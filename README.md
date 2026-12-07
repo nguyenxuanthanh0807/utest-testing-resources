@@ -16,13 +16,21 @@ testing-resources/
 │   ├── guide-utest-mobile-app.md
 │   └── ...
 ├── cycles/                      # Theo từng test cycle
-│   └── shoe-carnival-2026-11/   # Cycle hiện tại
+│   ├── shoe-carnival-2026-11/   # Cycle 3 - Mobile (đã tạo workspace)
+│   │   ├── README.md
+│   │   ├── test-case.md
+│   │   ├── bug-01-back-button/
+│   │   └── bug-02-coupons/
+│   ├── booking-charles-proxy-2026-11/   # Cycle 4 - Booking.com prep (tham khảo)
+│   │   ├── README.md            # Tổng quan cycle
+│   │   ├── test-case.md         # Test case submission
+│   │   └── charles-setup.md     # Charles setup + capture checklist
+│   └── swiss-charles-proxy-2026-12/     # Cycle 4 - SWISS (hiện tại)
 │       ├── README.md            # Tổng quan cycle
+│       ├── test-plan.md         # Test plan đầy đủ
 │       ├── test-case.md         # Test case submission
-│       ├── bug-01-back-button/  # Bug report #1
-│       │   └── report.md
-│       └── bug-02-coupons/      # Bug report #2
-│           └── report.md
+│       ├── charles-setup.md     # Charles setup + capture checklist
+│       └── bug-report-template.md
 └── README.md                    # File này
 ```
 
@@ -82,6 +90,14 @@ Trước khi submit, kiểm tra:
 
 ## 🔧 Tools
 
+### Charles Proxy Log (web cycles)
+| Item | Value |
+|------|-------|
+| Format | `.chls` / `.chlz` (Save Session) |
+| SSL proxying | Host `*`, Port `443` |
+| Verify decrypted | 🔵 / ⚡ icons — not 🔒 / ❌ |
+| Guide | `Academy/guide-web-debugging-proxy.md` |
+
 ### iOS Device Log Collection
 | Tool | Platform | Status |
 |------|----------|--------|
@@ -95,14 +111,34 @@ Trước khi submit, kiểm tra:
 
 ## 📊 Current Cycle Status
 
-### Shoe Carnival Mobile Testing (Nov 2026)
+### Charles Proxy Testing — SWISS (Dec 2026) · cycle 4/6
+
+| Item | Status |
+|------|--------|
+| Workspace | ✅ Created (`cycles/swiss-charles-proxy-2026-12/`) |
+| Test plan | ✅ Prepared (`test-plan.md`) |
+| Charles setup checklist | ✅ Prepared (`charles-setup.md`) |
+| Test case | ✅ Prepared, not executed |
+| Bug reports | 0 / 3 |
+| **Cycle Status** | **In Progress** |
+
+### Charles Proxy Testing — Booking.com (Nov 2026) · cycle 4/6 prep
+
+| Item | Status |
+|------|--------|
+| Workspace | 🗄️ Kept for reference (`cycles/booking-charles-proxy-2026-11/`) |
+| Test case | Not started |
+| Bug reports | 0 / 3 |
+| **Cycle Status** | **Superseded by SWISS cycle** |
+
+### Shoe Carnival Mobile Testing (Nov 2026) · cycle 3/6
 
 | Item | Status |
 |------|--------|
 | Bug #1 (Back button) | Draft |
 | Bug #2 (Coupons categories) | Draft |
 | Test case | In Progress |
-| **Cycle Status** | **In Progress** |
+| **Cycle Status** | **Paused** |
 
 ## 🔒 Security Notes
 
@@ -123,4 +159,4 @@ Trước khi submit, kiểm tra:
 ---
 
 **Maintained by:** nguyenxuanthanh0807
-**Last Updated:** 2026-11-17
+**Last Updated:** 2026-12-07
