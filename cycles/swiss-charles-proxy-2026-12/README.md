@@ -104,7 +104,7 @@ Hard limit: **≤ 50 characters**.
 
 | # | Title | Type | Priority | Status |
 |---|-------|------|----------|--------|
-| — | _chưa có_ | — | — | — |
+| 1 | `iPhone 15 - Register - No activation email` | Functional | High | 🟡 Draft — scope check + 3/3 pending |
 
 ## Test Case
 
