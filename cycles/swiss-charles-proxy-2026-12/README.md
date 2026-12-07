@@ -95,6 +95,7 @@ Hard limit: **≤ 50 characters**.
 |------|---------|
 | `test-plan.md` | Full test plan: scope, approach, scenarios, risks, exit criteria |
 | `test-case.md` | Executable test case to complete and submit (Submit Results) |
+| `test-case-submission.md` | Submission-ready test case with Action / Expected / Actual / Status columns |
 | `charles-setup.md` | Charles Proxy setup + log capture checklist for Windows 11 and iPhone 15 |
 | `bug-report-template.md` | Template to copy into `bug-XX-<name>/report.md` (max 3 bugs) |
 
