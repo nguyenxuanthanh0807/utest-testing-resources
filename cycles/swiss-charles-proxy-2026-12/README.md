@@ -97,6 +97,7 @@ Hard limit: **≤ 50 characters**.
 | `test-case.md` | Executable test case to complete and submit (Submit Results) |
 | `test-case-submission.md` | Submission-ready test case with Action / Expected / Actual / Status columns |
 | `test-case-02-account.md` | Case 2 — account creation, login/logout and password reset |
+| `test-case-04-flight-status.md` | Case 4 — flight status lookup and booking retrieval |
 | `charles-setup.md` | Charles Proxy setup + log capture checklist for Windows 11 and iPhone 15 |
 | `bug-report-template.md` | Template to copy into `bug-XX-<name>/report.md` (max 3 bugs) |
 
