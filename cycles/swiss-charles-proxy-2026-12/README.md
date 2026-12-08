@@ -109,17 +109,17 @@ Hard limit: **≤ 50 characters**.
 
 ## Test Case
 
-- **Status:** Prepared, not executed
-- **Location:** `test-case.md`
+- **Status:** Case 4 (Flight Status & Booking Retrieval) executed — all steps passed; ready to submit on uTest
+- **Location:** `test-case-04-flight-status.md`
 
 ## Timeline
 
 | Date | Activity |
 |------|----------|
 | 2026-12-07 | Workspace created, test plan + test case + Charles setup prepared |
-| TBD | Accept invitation + claim slot with the matching device |
-| TBD | Execute and submit the test case |
-| TBD | Collect Charles logs + submit 1–3 bug reports |
+| 2026-12-08 | Case 4 (Flight Status & Booking Retrieval) executed — all steps passed |
+| TBD | Submit Case 4 on uTest (Submit Results) |
+| TBD | Finalize and submit 1 bug report (activation email candidate pending scope + 3/3) |
 | TBD | Respond to TTL / receive pass grade |
 
 ## Resources
@@ -132,4 +132,4 @@ Hard limit: **≤ 50 characters**.
 ---
 
 **Created:** 2026-12-07
-**Last Updated:** 2026-12-07
+**Last Updated:** 2026-12-08
