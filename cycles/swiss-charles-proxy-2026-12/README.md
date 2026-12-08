@@ -25,6 +25,14 @@ To pass this cycle:
 > You cannot sign up for the next Academy cycle until this one is passed.
 > The pass grade is assigned 12–24 hours after the requirements are met and the work is approved.
 
+## TTL Guidance (2026-12-09)
+
+- Reset/reinstall **Charles and the certificates**, then restart both devices.
+- If it still fails, try **different devices and connections**.
+- **Do NOT exclude any traffic** for this training — keep SSL proxying `*` / `443`.
+- **Do NOT report** issues that only happen with Charles. Bugs must be reproducible by
+  regular users of the site/app.
+
 ## What's New in This Cycle
 
 - **Collecting Charles Proxy logs** — every bug report must include a decrypted `.chls` / `.chlz` session
@@ -105,7 +113,7 @@ Hard limit: **≤ 50 characters**.
 
 | # | Title | Type | Priority | Status |
 |---|-------|------|----------|--------|
-| 1 | `iPhone 15 - Register - No activation email` | Functional | High | 🟡 Draft — scope check + 3/3 pending |
+| 1 | `iPhone 15 - Register - No activation email` | Functional | High | 🟡 Draft — re-test WITHOUT Charles; only report if reproducible on a normal connection |
 
 ## Test Case
 
@@ -118,6 +126,7 @@ Hard limit: **≤ 50 characters**.
 |------|----------|
 | 2026-12-07 | Workspace created, test plan + test case + Charles setup prepared |
 | 2026-12-08 | Case 4 (Flight Status & Booking Retrieval) executed — all steps passed |
+| 2026-12-09 | TTL guidance: reset Charles/certs, no traffic exclusion, do not report Charles-only issues |
 | TBD | Submit Case 4 on uTest (Submit Results) |
 | TBD | Finalize and submit 1 bug report (activation email candidate pending scope + 3/3) |
 | TBD | Respond to TTL / receive pass grade |
@@ -132,4 +141,4 @@ Hard limit: **≤ 50 characters**.
 ---
 
 **Created:** 2026-12-07
-**Last Updated:** 2026-12-08
+**Last Updated:** 2026-12-09

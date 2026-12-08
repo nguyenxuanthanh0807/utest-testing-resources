@@ -21,8 +21,9 @@
 - [ ] Kiểm tra icon trong log: 🔵 blue circle / ⚡ lightning = **đã decrypt**;
       🔒 lock / ❌ red cross = **CHƯA decrypt** → cấu hình SSL sai
 
-> Dùng **default profile**, không filter Include/Exclude trừ khi TTL yêu cầu.
-> Nếu có filter cũ → `Proxy > Recording Settings` → xoá hết trước khi capture.
+> Dùng **default profile**, **không exclude bất kỳ traffic nào** (TTL 2026-12-09).
+> SSL proxying giữ `*` / `443`. Nếu có filter cũ → `Proxy > Recording Settings` /
+> `SSL Proxying Settings` → xoá hết Exclude trước khi capture.
 
 ## 2. Cài certificate trên iPhone 15 (khi test mobile)
 

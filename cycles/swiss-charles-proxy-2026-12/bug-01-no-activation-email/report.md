@@ -6,6 +6,11 @@
 > "Partner and External websites are OOS", nhưng focus area có "Miles & More integration".
 > **Bắt buộc hỏi TTL trong cycle chat trước.**
 
+> **TTL guidance (2026-12-09):** Không report lỗi chỉ xảy ra với Charles.
+> Phải **re-test flow này WITHOUT Charles/proxy** trên kết nối bình thường.
+> Chỉ submit nếu activation email vẫn không đến với user thường.
+> Nếu tắt Charles mà mail đến bình thường → **đóng draft, không report**.
+
 ## Issue Title
 
 ```
