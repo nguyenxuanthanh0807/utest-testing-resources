@@ -7,7 +7,10 @@
 ```
 testing-resources/
 ├── skills/
-│   └── utest-bug-reporting/     # Skill: Hướng dẫn log bug uTest
+│   ├── utest-bug-reporting/     # Skill: Hướng dẫn log bug uTest
+│   ├── utest-test-case/         # Skill: tạo test case + workspace cycle
+│   ├── utest-test-plan/         # Skill: lập test plan cho cycle
+│   └── utest-triage/            # Skill: phân loại trước khi báo bug
 │       └── SKILL.md
 ├── Academy/                     # Tài liệu uTest Academy (tiếng Việt)
 │   ├── README.md
@@ -25,12 +28,20 @@ testing-resources/
 │   │   ├── README.md            # Tổng quan cycle
 │   │   ├── test-case.md         # Test case submission
 │   │   └── charles-setup.md     # Charles setup + capture checklist
-│   └── swiss-charles-proxy-2026-12/     # Cycle 4 - SWISS (hiện tại)
+│   ├── swiss-charles-proxy-2026-12/     # Cycle 4 - SWISS
+│   │   ├── README.md            # Tổng quan cycle
+│   │   ├── test-plan.md         # Test plan đầy đủ
+│   │   ├── test-case.md         # Test case submission
+│   │   ├── charles-setup.md     # Charles setup + capture checklist
+│   │   └── bug-report-template.md
+│   └── sourcing-meta-facebook-2026-12-r2/  # Sourcing - payment instrument (hiện tại)
 │       ├── README.md            # Tổng quan cycle
-│       ├── test-plan.md         # Test plan đầy đủ
-│       ├── test-case.md         # Test case submission
-│       ├── charles-setup.md     # Charles setup + capture checklist
-│       └── bug-report-template.md
+│       ├── prep-checklist.md    # Việc cần chuẩn bị trước khi accept slot
+│       ├── check-card.ps1       # Kiểm tra thẻ (Luhn, Visa/Napas, hạn dùng)
+│       ├── submission-pack.md   # Field map + quy trình mã hoá + email mẫu
+│       ├── test-case.md         # Checklist nộp file Excel mã hoá
+│       ├── encrypt-and-verify.ps1 # Mã hoá 1 lệnh + tự kiểm tra
+│       └── verify-encryption.ps1 # Kiểm tra file đã mã hoá trước khi upload
 └── README.md                    # File này
 ```
 
@@ -75,9 +86,16 @@ Trước khi submit, kiểm tra:
 
 ## 📚 Learning Resources
 
-### Skill uTest Bug Reporting
-- **Location:** `skills/utest-bug-reporting/SKILL.md`
-- **Contents:** Title format, form fields, body template, attachments, checklist
+### Skills uTest
+| Skill | Location | Dùng khi |
+|-------|----------|----------|
+| `utest-bug-reporting` | `skills/utest-bug-reporting/SKILL.md` | Viết bug report: title, form fields, body, attachments |
+| `utest-test-case` | `skills/utest-test-case/SKILL.md` | Tạo workspace cycle + `test-case.md` từ brief |
+| `utest-test-plan` | `skills/utest-test-plan/SKILL.md` | Lập `test-plan.md` cho cycle nhiều vùng |
+| `utest-triage` | `skills/utest-triage/SKILL.md` | Phân loại trước khi báo bug, chặn báo sai |
+
+> Bản adapt từ NUS QA template (`test-case-generate`, `test-plan-create`, `test-triage`),
+> đã bỏ phần automation vì uTest cấm tự động hoá app của khách.
 
 ### uTest Academy Materials
 - **Location:** `Academy/`
@@ -110,6 +128,22 @@ Trước khi submit, kiểm tra:
 - **Photoshop/GIMP** - Manual blur
 
 ## 📊 Current Cycle Status
+
+### Sourcing — Meta/Facebook — Dec 2026 Round II · sourcing
+
+| Item | Status |
+|------|--------|
+| Workspace | ✅ Created (`cycles/sourcing-meta-facebook-2026-12-r2/`) |
+| Environment | Vietnam — DEBIT — VISA — VIETINBANK |
+| Prep checklist | ✅ Prepared (`prep-checklist.md`) |
+| Submission pack | ✅ Prepared (`submission-pack.md`) |
+| Encryption verifier | ✅ Ready (`verify-encryption.ps1`) |
+| One-command encrypt | ✅ Ready (`encrypt-and-verify.ps1`, tested) |
+| Encrypted-file tool | ✅ LibreOffice 25.2.5.2 |
+| Test case checklist | ✅ Prepared (`test-case.md`) |
+| Bug reports | N/A — no issues to report on this project |
+| Payout | VND 336,200.36 |
+| **Cycle Status** | **Preparing** |
 
 ### Charles Proxy Testing — SWISS (Dec 2026) · cycle 4/6
 
@@ -159,4 +193,4 @@ Trước khi submit, kiểm tra:
 ---
 
 **Maintained by:** nguyenxuanthanh0807
-**Last Updated:** 2026-12-07
+**Last Updated:** 2026-12-08

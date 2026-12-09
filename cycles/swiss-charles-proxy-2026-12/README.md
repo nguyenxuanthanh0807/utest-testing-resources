@@ -60,6 +60,7 @@ To pass this cycle:
 ## Out of Scope
 
 - "Send feedback" and partner/external websites — e.g. Lufthansa Group for Business, Booking.com hotel links, rental cars, parking, tours, SWISS eSIM
+- **`shop.swiss.com` (SWISS Shop)** — subdomain riêng, không nằm trong 5 focus areas. Ghi nhận 2026-12-09: trả về trang lỗi hạ tầng "Application is not available" (route OpenShift/Kubernetes không có pod phục vụ) — lỗi deploy, không phải lỗi sản phẩm
 - Field validation issues (see `Field_validation.png` in the cycle)
 - Accessibility, usability and security issues
 - Landscape-mode issues on mobile, desktop view in a mobile browser, browser-window resize issues
