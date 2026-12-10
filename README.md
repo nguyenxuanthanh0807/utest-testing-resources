@@ -42,6 +42,12 @@ testing-resources/
 │       ├── test-case.md         # Checklist nộp file Excel mã hoá
 │       ├── encrypt-and-verify.ps1 # Mã hoá 1 lệnh + tự kiểm tra
 │       └── verify-encryption.ps1 # Kiểm tra file đã mã hoá trước khi upload
+├── nghi-viec/                   # Nghỉ việc & Bảo hiểm thất nghiệp
+│   ├── README.md                # Tổng quan + checklist + mốc thời gian
+│   ├── huong-dan-bhtn.md        # Hướng dẫn nộp hồ sơ & khai báo tìm việc online
+│   ├── links.md                 # Video hướng dẫn + cổng dịch vụ công
+│   ├── images/                  # Ảnh hướng dẫn (không có PII)
+│   └── ho-so-ca-nhan/           # Giấy tờ cá nhân — gitignored
 └── README.md                    # File này
 ```
 
@@ -105,6 +111,10 @@ Trước khi submit, kiểm tra:
 - [uTest Academy](https://www.utest.com/academy/)
 - [awesome-testing](https://github.com/TheJambo/awesome-testing)
 - [howtheytest](https://github.com/abhivaikar/howtheytest)
+
+### Nghỉ việc & BHTN
+- **Location:** `nghi-viec/`
+- **Contents:** điều kiện hưởng, hồ sơ, nộp online qua VNeID, khai báo tìm việc hàng tháng online, link video hướng dẫn
 
 ## 🔧 Tools
 

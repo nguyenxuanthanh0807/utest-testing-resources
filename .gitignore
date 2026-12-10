@@ -35,3 +35,9 @@ cycles/**/*.chlz
 cycles/**/*.xlsx
 cycles/**/*.xls
 *payment-instrument*
+
+# Nghi viec - personal documents, never commit
+nghi-viec/ho-so-ca-nhan/*
+!nghi-viec/ho-so-ca-nhan/.gitkeep
+!nghi-viec/ho-so-ca-nhan/README.md
+
