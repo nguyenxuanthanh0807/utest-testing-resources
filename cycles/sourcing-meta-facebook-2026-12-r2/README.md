@@ -169,9 +169,11 @@ last name, uTest ID, and uTest email address in the body.
 |------|--------|
 | Workspace | ✅ Created |
 | Cycle trên uTest | ✅ **Đúng cycle**: `#568415` — *"Sourcing - Meta/Facebook - Multiple Countries - Dec 2026 - Round II / Test Cycle"* |
-| Thời gian cycle | 2026-12-08 09:43 → **2026-12-20 09:00** (còn 12 ngày) |
+| Thời gian cycle | 2026-12-08 09:43 → **2026-12-20 09:00** (còn ~9 ngày tính đến 2026-12-11) |
 | Claimed Slots | ✅ Trống — *"You have no slots claimed right now"* (không có đồng hồ nào đang chạy) |
-| Slot availability | ⛔ **0 slot khả dụng** (kiểm tra 2026-12-08 10:49) |
+| Slot availability | ⛔ **0 slot khả dụng** — kiểm tra 2026-12-08 10:49, re-check 2026-12-11 vẫn 0 |
+| Chat room 568415 | 💬 3 thread đang mở — xem mục *Chat room — trạng thái thread* |
+| Tin hỏi TE về slot | 🟡 Đã soạn 2026-12-11 — chờ gửi vào room 568415 |
 | Prep checklist | ✅ Prepared (`prep-checklist.md`) |
 | Submission pack | ✅ Prepared (`submission-pack.md`) |
 | Encryption verifier | ✅ Ready (`verify-encryption.ps1`, tested) |
@@ -186,6 +188,47 @@ last name, uTest ID, and uTest email address in the body.
 | Test case approved | ⬜ |
 | **Cycle Status** | **Preparing** |
 
+## Chat room 568415 — trạng thái thread (2026-12-11)
+
+Room: **Questions** · Test Cycle ID `568415` · Thread `testcycle_568415_questions`
+
+| # | Tester | Nội dung | Trạng thái |
+|---|--------|----------|------------|
+| 1 | Christina Savvidou | Hỏi có được tự chọn environment không (Revolut bắt buộc, PI khai Eurobank Cyprus) | ✅ TE **Fabio Torres** trả lời: được chọn **tổ hợp environment bất kỳ** cho cycle của họ; project khác có thể khác rule; câu hỏi về tracking cycle thì gửi email |
+| 2 | Oleksandr Lukashchuk | Lỗi khi claim slot OTP/2FA: *"Failure: Test cycle has 251 test case claims out of the allowed 250"* — xin tăng limit để nộp 5 report | 🟡 Chưa có trả lời |
+| 3 | Stavros Tsakiridis | Cùng lỗi giới hạn slot, muốn claim 6 slot | 🟡 Chưa có trả lời |
+
+**Áp dụng cho mình:** #2/#3 là lỗi **giới hạn test case claims** của cycle (251/250), khác với
+tình trạng "0 slot khả dụng" của mình (slot chưa được mở hoặc chưa cấp cho environment VN).
+Chưa gặp đúng lỗi đó thì **không reply "+1"** — chỉ làm loãng thread.
+
+### Tin đã soạn — hỏi TE về slot (chưa gửi)
+
+```
+Hi Fabio, hi Neeraj,
+
+I'd like to check on slot availability for this cycle. My specified
+environment is Vietnam - DEBIT - VISA - VietinBank, my tester profile is up
+to date with that instrument, and I currently have no slots claimed.
+
+The Slots tab still shows "There are currently no available slots for you to
+claim" (0 results). Since the cycle ends on 20 Dec, could you confirm:
+
+1. Will a slot for Vietnam - DEBIT - VISA - VietinBank be opened in this round?
+2. Is there anything in my profile or PI verification I should fix so the slot
+   becomes visible to me?
+
+Thanks,
+Thành Xuân
+```
+
+**Kiểm tra trước khi gửi:**
+
+- [ ] Tester Profile → Payment Instruments: `VietinBank / Vietnam / DEBIT / VISA` = **Verified**
+- [ ] Tester Profile → Environments: đúng `Vietnam - DEBIT - VISA - VietinBank`
+- [ ] Cycle 568415: đã accept Test Cycle Agreement / tick Confirm Special Requirements
+- [ ] Không nêu số thẻ, số dư hay chi tiết ngân hàng trong chat công khai
+
 ## Timeline
 
 | Date | Activity |
@@ -193,6 +236,7 @@ last name, uTest ID, and uTest email address in the body.
 | 2026-12-08 | Workspace created, checklist prepared |
 | 2026-12-08 10:49 | Xác nhận đúng cycle `#568415` (Round II). Claimed Slots trống, 0 slot khả dụng. Cycle end **2026-12-20 09:00** |
 | 2026-12-08 → 2026-12-20 | Theo dõi slot 2 lần/ngày; cập nhật tester profile nếu cần |
+| 2026-12-11 | Re-check slot: vẫn 0 khả dụng. Đọc room 568415 (3 thread: environment, 2× lỗi limit 250 claims). Soạn tin hỏi TE về slot — chờ gửi |
 | TBD | Accept slot + claim test case (1-hour window) |
 | TBD | Fill, encrypt, email passcode, upload file |
 | TBD | Test case approved |
@@ -208,4 +252,4 @@ last name, uTest ID, and uTest email address in the body.
 ---
 
 **Created:** 2026-12-08
-**Last Updated:** 2026-12-08
+**Last Updated:** 2026-12-11

@@ -116,6 +116,28 @@ Hard limit: **≤ 50 characters**.
 |---|-------|------|----------|--------|
 | 1 | `iPhone 15 - Register - No activation email` | Functional | High | 🟡 Draft — re-test WITHOUT Charles; only report if reproducible on a normal connection |
 
+## TTL Feedback
+
+### 2026-12-11 — Issue title correction (Michael Ephraim K. Palee)
+
+> "Your title description will better be written as: Wrong warning message
+> displayed during a 'Multi-city' search"
+
+| Field | Value |
+|-------|-------|
+| **Issue** | Multi-city search shows a wrong warning message (reported on uTest — not logged locally yet) |
+| **Environment** | Apple iPhone 15 — iOS 26.5, Safari |
+| **TTL wording** | `Wrong warning message displayed during a "Multi-city" search` |
+| **Problems with TTL wording** | 1) typo `dispalyed` → `displayed`; 2) 58 chars, over the ≤ 50 rule; 3) no `Device - Area -` prefix |
+| **Corrected — follow TTL exactly** | `Wrong warning message displayed during a "Multi-city" search` (58) |
+| **Final title applied on uTest** | `iPhone 15 - Flight search - Wrong warning message displayed during a "Multi-city" search` (86) |
+| **Status** | 🟡 Edited in Edit Issue — Submit Issue + confirm requested info pending |
+
+Edit steps: open the issue → **Actions → Edit Issue** → replace the title →
+**Submit Issue** → then **"Confirm all requested info is added"** (or
+**Actions → Send Requested Info**) so the status returns to `New` and the TTL
+is notified. Without that click the report stays in `Info Requested`.
+
 ## Test Case
 
 - **Status:** Case 4 (Flight Status & Booking Retrieval) executed — all steps passed; ready to submit on uTest
@@ -128,6 +150,7 @@ Hard limit: **≤ 50 characters**.
 | 2026-12-07 | Workspace created, test plan + test case + Charles setup prepared |
 | 2026-12-08 | Case 4 (Flight Status & Booking Retrieval) executed — all steps passed |
 | 2026-12-09 | TTL guidance: reset Charles/certs, no traffic exclusion, do not report Charles-only issues |
+| 2026-12-11 | TTL feedback: correct issue title (Multi-city wrong warning) → edit + confirm pending |
 | TBD | Submit Case 4 on uTest (Submit Results) |
 | TBD | Finalize and submit 1 bug report (activation email candidate pending scope + 3/3) |
 | TBD | Respond to TTL / receive pass grade |
@@ -142,4 +165,4 @@ Hard limit: **≤ 50 characters**.
 ---
 
 **Created:** 2026-12-07
-**Last Updated:** 2026-12-09
+**Last Updated:** 2026-12-11

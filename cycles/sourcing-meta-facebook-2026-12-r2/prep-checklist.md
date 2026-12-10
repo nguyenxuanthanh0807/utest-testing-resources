@@ -145,8 +145,9 @@ Script sẽ hỏi mật khẩu (ẩn, 2 lần), tạo `template-filled-encrypted
 | Ngày kiểm tra | Kết quả |
 |---------------|---------|
 | 2026-12-08 10:24 | ⛔ Available Slots: *"There are currently no available slots for you to claim"* (0 kết quả) |
+| 2026-12-11 | ⛔ Vẫn 0 slot. Room 568415 có 3 thread (environment + 2 lỗi limit 250 claims) — xem `README.md` mục *Chat room 568415* |
 
-**Cycle End: ~2026-12-20** — chỉ còn khoảng 12 ngày. Nếu không có slot được mở, cycle kết thúc
+**Cycle End: ~2026-12-20** — chỉ còn khoảng **9 ngày** (tính đến 2026-12-11). Nếu không có slot được mở, cycle kết thúc
 mà không nhận được gì → **phải theo dõi thường xuyên**.
 
 ### Quy trình theo dõi slot (2 lần/ngày)
