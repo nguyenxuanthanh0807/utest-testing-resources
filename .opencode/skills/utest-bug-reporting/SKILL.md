@@ -9,6 +9,40 @@ description: Help with uTest bug reporting for mobile testing cycles. Includes t
 
 ---
 
+## 0. BẮT BUỘC — Quét Issues List của cycle TRƯỚC khi viết report
+
+**Không được bắt đầu viết report khi chưa quét Issues List.** Đây là lỗi bị reject nhiều nhất ở
+các cycle Academy (reject `DNFI`).
+
+### Quy trình 4 bước
+
+1. Mở danh sách issue của cycle: `https://platform.utest.com/testcycles/<CYCLE_ID>/issues`
+2. Nhập từ khoá vào ô **Search Title Only** (từ khoá = **danh từ chính** của hiện tượng, ví dụ
+   `pagination`, `filter`, `404`, `video`, `count`, `blurred`, `search`), rồi **Ctrl+F** trên
+   danh sách title để soát lại lần hai.
+3. Quét **hết các trang**: pager `‹ 1 2 ›`, và gỡ mọi filter (`My Bugs Only`,
+   `Include Resolved`, `Reset all filters`) để không bị giới hạn kết quả.
+4. So sánh theo 3 mức:
+
+| Mức | Dấu hiệu | Hành động |
+|---|---|---|
+| **Trùng nguyên văn** | Cùng trang, cùng hành vi, cùng kết quả | **+1 (confirm)** issue đó → ghi ID vào Actual Result của step → **không tạo issue mới** |
+| **Cùng root cause / permutation** | Cùng lỗi nhưng ở trang/khu vực khác | **Không báo** (test case: +1 + dán ID) |
+| **Khác root cause** | Cùng vùng nhưng hành vi khác hẳn | Được báo, nhưng phải ghi rõ khác ở đâu trong report |
+
+### Luật bổ sung
+
+- **Issue đã Rejected vẫn phải đọc.** Nếu cùng hiện tượng đã bị reject (`DNFI` = không theo
+  hướng dẫn, `WAD` = works as designed) thì **không báo lại**, trừ khi có bằng chứng mới
+  (repro 3/3 + môi trường khác) và phải nêu rõ trong report.
+- Ghi bằng chứng dup-check **ngay trong body report**:
+  `Duplicate check: searched "<kw1>, <kw2>" on <ngày>; closest issues: <ID> (<title>) — khác ở chỗ ...`
+- Cycle chưa có issue nào: ghi `Duplicate check: N/A (issues list trống, <ngày>)`, **không** bỏ bước.
+- Bug tìm thấy trong lúc chạy test case: dup-check **trước khi** bấm `Fail & Report Issue`,
+  vì sau khi bấm là form issue mở ra ngay.
+
+---
+
 ## 1. Title — BẮT BUỘC đúng format VÀ ≤ 50 KÝ TỰ
 
 **Format:** `Device Name - Area - Issue Description`
@@ -206,6 +240,8 @@ Khi cycle yêu cầu `.chls` / `.chlz` thay cho device log:
 
 ### Checklist bắt buộc
 
+- [ ] **Đã quét Issues List của cycle** (bước 0): search + Ctrl+F + hết các trang, kể cả issue
+      Rejected — và đã ghi dòng `Duplicate check: …` trong body
 - [ ] **Title** đúng format `Device - Area - Issue` VÀ ≤ 50 ký tự
 - [ ] Đã **đếm ký tự** của title
 - [ ] **Type** đã chọn đúng (Crash / Functional / Performance / Visual / Content)
@@ -222,7 +258,9 @@ Khi cycle yêu cầu `.chls` / `.chlz` thay cho device log:
 
 ### Kiểm tra trùng lặp
 
-Nếu có nhiều bug cùng loại (ví dụ: 2 bug "control không phản hồi"), chuẩn bị câu giải thích:
+Bước 0 ở trên là **cổng chặn**: chưa quét Issues List của cycle thì không được submit. Sau khi quét,
+nếu vẫn có nhiều bug cùng loại trong batch của bạn (ví dụ 2 bug "control không phản hồi"),
+chuẩn bị câu giải thích:
 
 > These are two separate defects on two different screens. Bug #1 is [mô tả bug 1]. Bug #2 is [mô tả bug 2]. Different area, different behaviour, different repro steps.
 

@@ -49,9 +49,17 @@ cycle nói rõ là trong scope:
 
 ### Step 4: Kiểm tra trùng và hạn mức
 
-- Đã có bug cùng hiện tượng trong `cycles/<cycle>/bug-*/report.md` chưa?
+**Bắt buộc, không được bỏ qua — đây là lý do reject số 1 ở cycle Academy (`DNFI`):**
+
+- **Issues List của cycle** trên uTest: `https://platform.utest.com/testcycles/<CYCLE_ID>/issues`
+  → search theo danh từ chính của hiện tượng, Ctrl+F, quét **hết các trang**, đọc cả issue đã
+  `Rejected` / `Rejected (DNFI)` / `Rejected (WAD)`
+- File local trong `cycles/<cycle>/bug-*/report.md` (tránh tự trùng với chính mình)
 - Đã đạt **3 bug** của cycle chưa? (AGENTS.md)
 - Đã từng nộp bug này cho cycle khác chưa?
+
+Quy tắc: trùng nguyên văn hoặc cùng root cause → **+1 (confirm)** issue đó và ghi ID vào Actual
+Result, **không** tạo issue mới. Biến thể cùng bug ở trang khác = **permutation = không báo**.
 
 Nếu trùng hoặc vượt hạn mức → **không báo thêm**.
 

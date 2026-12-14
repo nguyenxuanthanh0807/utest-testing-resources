@@ -1,6 +1,26 @@
 {
   "$schema": "https://opencode.ai/config.json",
   "disabled_providers": [],
+  // Browser MCP: Chrome DevTools (launches its own visible Chrome with a dedicated profile)
+  // Dùng để đọc console/network + screenshot khi test Kering; việc click/evidence vẫn do người dùng làm.
+  "mcp": {
+    "servers": {
+      "chrome-devtools": {
+        "type": "local",
+        "command": [
+          "npx",
+          "-y",
+          "chrome-devtools-mcp@latest",
+          "--viewport",
+          "1920x1080",
+          "--no-usageStatistics"
+        ],
+        "timeout": {
+          "startup": 120000
+        }
+      }
+    }
+  },
   "model": "nus-llm/qwen-3.7-flash",
   "small_model": "nus-llm/deepseek-v4.1-flash",
   "provider": {

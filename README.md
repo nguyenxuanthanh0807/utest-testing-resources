@@ -139,6 +139,19 @@ Trước khi submit, kiểm tra:
 
 ## 📊 Current Cycle Status
 
+### Kering Corporate Website — uTest Academy Cycle 5/6 (Dec 2026) · đang chạy
+
+| Item | Status |
+|------|--------|
+| Cycle | `#568581` — Test URL https://www.kering.com/en/ |
+| Window | 2026-12-14 18:00 → 2026-12-17 16:00 (giờ VN) |
+| Workspace | ✅ Created (`cycles/kering-corporate-2026-12/`) |
+| Test plan | ✅ Prepared (`test-plan.md`) |
+| Test case | ✅ Prepared (`test-case.md`) — chưa execute |
+| Bug report template | ✅ Prepared (`bug-report-template.md`) |
+| Bug reports | 0 / 3 (cần 1 approved) |
+| **Cycle Status** | **In Progress** |
+
 ### Sourcing — Meta/Facebook — Dec 2026 Round II · sourcing
 
 | Item | Status |

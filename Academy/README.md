@@ -18,7 +18,7 @@ uTest Academy là chương trình đào tạo của uTest/Applause, gồm các *
 | 2 | Computer Testing | Phải pass cycle 1 | ⚪ Chưa mở |
 | 3 | Mobile Device Testing | Phải pass cycle 2 | ⚪ Chưa mở |
 | 4 | Charles Proxy Testing | Phải pass cycle 3 | ⚪ Chưa mở |
-| 5 | Academy Challenge | Phải pass cycle 4 | ⚪ Chưa mở |
+| 5 | Academy Challenge (cycle #568581 — kering.com) | Phải pass cycle 4 | 🟢 **ĐANG TEST** (deadline 17/12/2026 16:00) |
 | 6 | Academy All Stars | **Chỉ được mời** (phải pass cả 5 cycle trước + report chất lượng cao) | ⚪ Chưa mở |
 
 ## 💰 Lợi ích tham gia Academy

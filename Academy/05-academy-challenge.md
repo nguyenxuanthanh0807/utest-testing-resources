@@ -1,12 +1,52 @@
 # 05 — Academy Challenge
 
-> ⚪ Trạng thái: CHƯA MỞ (phải pass Charles Proxy Testing trước)
+> 🟢 Trạng thái: **ĐANG MỞ** — cycle `#568581` (14/12 → 17/12/2026 16:00)
+> Workspace: `cycles/kering-corporate-2026-12/`
 
-## Mục tiêu học tập (sẽ điền khi mở cycle)
-- [ ] (điền sau khi đọc overview)
+## Cycle đang chạy
+
+| Field | Value |
+|---|---|
+| Cycle | `#568581` — uTest Academy — Dec 14, 2026 — Challenge — Group 1 |
+| Type | Exploratory with Test Cases · Build 5 |
+| Test Case | `#12641992` — Academy - Challenge 1 Test Case - 2026 |
+| Slot / Environment | `Computer - Any browser` → `Windows 11 Home - Chrome` |
+| Test URL | https://www.kering.com/en/ |
+| Payout | VND 0.00 (training — mục tiêu là pass) |
+| Cần để pass | **1 test case approved + 1 bug approved**, tối đa 3 bug |
+| Cycle End | 17/12/2026 16:00 (giờ VN) |
+
+## 10 step của test case
+
+1. Đọc uTest Terms of Use + AI Guidelines → Done
+2. Đọc Academy Notes (luật Pass / Fail & Report Issue / +1) → Done
+3. Screenshot **About screen** (`Win + R` → `winver`) — min 1 ảnh
+4. **Group**
+5. **Houses**
+6. **Talent**
+7. **Sustainability**
+8. **Finance**
+9. **Press**
+10. **Submitting a Review** → Submit review → Done → **Submit Results + Finish**
+
+Mỗi nav (step 4–9): test link / button / ảnh / video / recommended resources, nộp **≥ 2 ảnh
+thuộc 2 category khác nhau**. Tổng ảnh tối thiểu **≥ 13**.
+
+## Bài học rút ra (điền sau khi xong cycle)
+
+- 
 
 ## Ghi chú từ overview
-(điền sau)
+
+- Support 14/12: phản hồi **chậm hơn bình thường**, **không mở ticket mới** — dùng cycle chat.
+- Cycle cấm: accessibility / usability / security, field validation, Contact Us, lỗi trên site
+  brand, lỗi không repro > 2 lần, > 3 bug.
+- Review **phải tự viết**, dùng AI có thể bị ban account.
 
 ## FAQ
-(điền sau)
+
+- **Fail một step mà chưa có bug?** → `Fail & Report Issue` tạo issue ngay tại step, hoặc `+1`
+  issue đã có rồi dán issue ID vào Actual Result.
+- **Quên upload ảnh?** → quay lại step bấm upload, ảnh chưa đủ minimum thì step coi như chưa xong.
+- **Bấm Done xong rồi mới phát hiện bug?** → vẫn report qua nút **Report Issue** của cycle,
+  nhưng step đã Pass thì không sửa lại được.
