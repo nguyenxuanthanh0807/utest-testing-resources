@@ -160,4 +160,52 @@ Mục đích: test mà **không trùng** và **không rơi vào nhóm bị rejec
 
 ---
 
+## 7. Nhật ký quét tự động 15/12 — kết quả ÂM (đừng làm lại)
+
+### 7.1 Đối chiếu số liệu EP&L với PDF impact report
+
+Đã tải `260603_KERING_DD_25_FULL_Light_fd5000f7a4.pdf` (8,4 MB, **75 trang**), extract text bằng
+pdfjs, so từng con số với 3 trang web:
+
+| Chỉ số | Web | PDF impact report 2025 | Kết luận |
+|---|---|---|---|
+| Tổng GHG 2025 (market-based) | 1.860.845 tCO₂e | 1.860.845 | ✅ khớp |
+| Scope 1+2 (energy use) | 41.802 t (~2%) | 41.802 (−4% vs 2022) | ✅ khớp |
+| Scope 3 | 1.819.043 t | 1.819.043 | ✅ khớp |
+| Scope 1&2: 2022 / 2033 target | 43.503 / 19.750 | 43.503 / 19.750 | ✅ khớp |
+| Scope 3 FLAG: 2022 / 2025 / 2033 | 477.786 / 341.825 / 289.538 | giống hệt | ✅ khớp |
+| GHG theo tier | 45,2 / 18,4 / 7,6 / 9,8 / 17,3 / 0,9 / 0,9 | 45 / 18 / 8 / 10 / 17 / 1 / 1 | ✅ khớp (làm tròn) |
+| Land use theo tier | 89,5 / 1,6 / 1,4 / 6,6 / 0,8 / 0,1 / 0 | 90 / 2 / 1 / 6 / 1 / 0 / 0 | ≈ lệch 0,6% ở Tier 1 (làm tròn) |
+| Water withdrawal theo tier | 50 / 19,9 / 6,4 / 4,3 / 17,2 / 2,1 / 0 | 50 / 20 / 7 / 4 / 17 / 2 / 0 | ≈ lệch 0,6% ở Tier 2 (làm tròn) |
+
+→ **Không có bug số liệu.** Chênh lệch chỉ do làm tròn → thuộc nhóm "minor content" (OOS).
+
+### 7.2 Quét 75 trang thuộc các vùng trống — 0 lỗi
+
+| Nhóm | Số trang | Kết quả |
+|---|---|---|
+| Women in Motion (13) + 40 rue de Sèvres (6) | 19 | 0 ảnh lỗi, 0 trang trắng. 2 URL trả 502 **một lần** (`key-dates`, `cannes-festival`) nhưng retry **3/3 = 200** → lỗi biên tạm thời, không báo |
+| 14 brand careers + 4 region | 18 | 0 ảnh lỗi, đều có h1 + nội dung |
+| Sustainability subpages (biodiversity 4 stage · water · regenerative fund + FAQ + projects · supply chain 3 · innovating 5 · climate 3 · historic commitment · esg performance · publications-and-videos · fashion-and-biodiversity · podcast · agenda) | 25 | 0 ảnh lỗi, 0 trang trắng |
+| Finance (about-kering · breakdown share capital · financial calendar · debt financing · uk tax strategy · your-publications · being-a-shareholder · CMD · jewelry day) + Press (3 special reports + resources) | 13 | 0 ảnh lỗi, 0 trang trắng |
+
+### 7.3 Search section filter — KHÔNG phải bug
+
+Đo bằng `POST /api/search-content/` (cách nhau 2,5s để tránh cache):
+- `cannes` → 51 · `cannes` + Finance → **1** · `cannes` + Houses → 31 → filter **chạy đúng**
+- Trường hợp "lọc không đổi số" trước đó (sustainability + `dd` = 55 = baseline) là do
+  **category chồng nhau**, không phải lỗi
+- Lưu ý: gọi API từ trang chủ trả **rỗng**, phải gọi từ `/press/news/` mới có kết quả
+
+### 7.4 Còn lại thật sự phải làm bằng mắt
+
+Sau 75 trang + PDF + search filter, thứ duy nhất automation **không** chấm được:
+1. Nội dung chữ đúng/sai (năm, tên người, giải thưởng) trên Women in Motion & 40 rue de Sèvres
+2. Ngày trong `financial-calendar` có hợp lý không (quá khứ/tương lai)
+3. Thuộc tính job (brand/quốc gia) trong job detail
+4. Chất lượng ảnh/video cảm nhận bằng mắt
+5. Interaction: timeline Group history, tab EP&L, cookie settings
+
+---
+
 **Snapshot:** 15/12/2026 · **Nguồn:** issues list cycle #568581 (47 issue)
