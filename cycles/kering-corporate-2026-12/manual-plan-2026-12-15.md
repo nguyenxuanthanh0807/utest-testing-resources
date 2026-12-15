@@ -4,6 +4,10 @@ Cycle `#568581` · Test case `#12641992` · Deadline cycle **17/12 16:00**
 Môi trường cố định: **Windows 11 Home – Chrome**, slot `Computer – Any browser`
 Run log để ghi giờ + findings: `run-log.md` · Tra duplicate: `issues-snapshot.md` + `test-areas.md`
 
+> **Cập nhật 15/12:** issues list đã tăng lên **47 issue** (trước 28), trong đó **6 issue đã được
+> Approved**. Vùng test đã được lọc lại trong `test-areas.md` (mục 3 — VÙNG TRỐNG).
+> **Block "Finance dividend" đã bị bỏ** vì 7339322 đã báo đúng chỗ đó.
+
 > Nguyên tắc: mọi việc dưới đây **không thể chấm bằng automation** (so sánh bằng mắt, đối chiếu
 > 2 nguồn số liệu, cảm nhận điều hướng, nội dung đúng/sai). MCP chỉ dùng để đọc console/network
 > và chụp ảnh khi bạn cần.
@@ -17,7 +21,7 @@ Run log để ghi giờ + findings: `run-log.md` · Tra duplicate: `issues-snaps
 | 09:00–09:10 | **0a** | Refresh `platform.utest.com/testcycles/568581/issues` (pager `‹ 1 2 ›`), Ctrl+F các từ khoá của hôm nay | Biết ngay sáng nay có ai báo trùng chưa |
 | 09:10–10:15 | **1** | **Chạy tay test case 10 step + chụp 13 ảnh** (step 1 đã Done) | 13 ảnh trong `evidence/` |
 | 10:15–10:55 | **2** | Sustainability: đối chiếu số liệu web ↔ PDF impact report | Ghi 3–5 con số đã so + kết luận |
-| 10:55–11:20 | **3** | Finance: bảng dividend + custom date range | Kết luận chart/date range |
+| 10:55–11:20 | **3** | Search overlay: chọn 2 section + sort BY DATE | Kết luận filter/sort |
 | 11:20–11:35 | **4** | Language switcher ở 5 trang con | 5 dòng "trước → sau" |
 | 11:35–12:00 | **5** | Talent: filter country + brand, kiểm tra thuộc tính job | Danh sách job sai (nếu có) |
 | 12:00–13:00 | — | Nghỉ | |
@@ -89,19 +93,25 @@ năm/kỳ bị sai · đơn vị sai.
 
 ---
 
-## Block 3 — Finance: dividend + custom date range (25 phút)
+## Block 3 — Search overlay: filter nhiều section + sort BY DATE (25 phút)
 
-**URL:** `https://www.kering.com/en/finance/kering-share/`
+> ⚠️ **Block "Finance dividend" đã bị BỎ** — issue 7339322 đã báo đúng chỗ đó
+> ("2024 interim dividend €4.00 in text but €2.00 in chart"). Thay bằng vùng U2/U3 trong
+> `test-areas.md`, chưa ai báo.
 
-1. Kéo xuống bảng **dividend history**. Ghi lại toàn bộ các dòng (năm / số tiền / loại).
-2. Mở `https://www.kering.com/en/finance/publications/?...` hoặc trang News, tìm thông cáo
-   *"Interim dividend financial year 20xx"* → so số tiền với bảng. Lệch = bug **Content**.
-3. Trong module chart (iframe `kering.symex.be`): tick **Start date** = 01/01/2015, **End date** =
-   31/12/2016 → **Validate**.
-   - Kỳ vọng: chart vẽ đúng 2015–2016, trục thời gian đúng khoảng.
-   - Nếu chart trắng / không đổi / trục sai → bug **Functional** (mô tả đúng cái user thấy trên
-     kering.com, không nói về "iframe của bên thứ ba").
-4. Thử tiếp **5 years** rồi **of the day** — xem có kẹt ở một range không.
+**URL:** `https://www.kering.com/en/` → icon search ở header
+
+1. Gõ `sustainability` → chờ ~3s (site có debounce) → ghi số kết quả (hiện tại: **55**).
+2. Tick **2 section cùng lúc**: `SUSTAINABILITY` + `FINANCE` → ghi số kết quả.
+   - Kỳ vọng: kết quả chỉ thuộc 1 trong 2 section; số lượng = union của 2 lần lọc riêng.
+   - Nếu kết quả vẫn lẫn Press/Talent/Houses → bug **Functional**.
+3. Bỏ tick, chọn sort **FROM OLDEST TO MOST RECENT** → kiểm tra 5 kết quả đầu có ngày tăng dần thật.
+4. Đổi sang **FROM MOST RECENT TO OLDEST** → ngày phải giảm dần.
+5. Lặp lại bước 2–4 với keyword `dividend` (dễ thấy section Finance).
+
+**Bug hợp lệ khi:** tick section mà kết quả không lọc đúng · sort không đổi thứ tự · số kết quả
+không khớp danh sách hiển thị.
+**Không báo:** kết quả "chưa hiện ngay" do debounce 2–3s.
 
 ---
 
@@ -132,7 +142,8 @@ Ghi rõ 5 URL trước → 5 URL sau.
 2. Kiểm tra **10 job đầu**: brand có đúng Gucci? location có đúng France?
 3. Đổi sang **Boucheron** + **Japan**, lặp lại.
 4. Nếu job lọt sai thuộc tính → bug **Functional** (thuộc tính sai).
-   ⚠️ **Không báo lỗi số lượng** (đã có 3 người báo, đều bị reject).
+   ⚠️ **Không báo lỗi số lượng job**: 7339161 đã được **Approved** (vùng đó có người báo rồi);
+   cũng tránh 7339223 (filter ngừng hoạt động sau reset South America).
 
 ---
 
@@ -147,7 +158,8 @@ Ghi rõ 5 URL trước → 5 URL sau.
 
 ## Block 7 — Houses: 10 brand còn lại (25 phút)
 
-Bỏ **Saint Laurent** (video đã bị báo). Mỗi brand còn lại chỉ cần 2 câu:
+Bỏ **Saint Laurent** (video đã bị báo 7339190 — Approved), **Qeelin** (logo X — 7339366),
+**Pomellato** (content không phải tiếng Anh — 7339070). Mỗi brand còn lại chỉ cần 2 câu:
 1. Tiêu đề/mô tả có đúng brand không (không lẫn brand khác)?
 2. Link **Discover** ra site brand có đúng domain không?
 

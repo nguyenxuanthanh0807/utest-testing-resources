@@ -1,88 +1,89 @@
 # Issues snapshot — Cycle #568581 (uTest Academy Challenge, Group 1)
 
-Lấy trực tiếp từ `https://platform.utest.com/testcycles/568581/issues` (MCP, session đã đăng nhập)
-ngày **2026-12-14 ~21:15**. Tổng cộng lúc lấy: **28 issue** (2 trang, 25 + 3).
+Nguồn: `https://platform.utest.com/testcycles/568581/issues` — lấy bằng MCP browser, session đăng nhập.
+**Cập nhật: 15/12/2026** · Tổng: **47 issue** (2 trang, pager `‹ 1 2 ›`)
 
-> Mục đích: tra duplicate **trước khi** submit. Lấy lại snapshot mới ngay trước khi bấm Report Issue
-> vì cycle này issue mới xuất hiện liên tục (25 issue mới trong ~3 giờ đầu).
-
-## Toàn bộ issue (mới → cũ)
-
-| ID | Status | Title |
-|---|---|---|
-| 7339214 | New | Windows 11 Pro - ESG disclosure page - Filter Search Dropdown is not Functioning |
-| 7339202 | New | Windows 11 Pro-Search - A page opens that displays a "Page not found" error |
-| 7339198 | **Rejected (DNFI)** | macOS Sonoma 14.5 - Talent - South America link says 47 jobs but page lists 6 |
-| 7339197 | New | Windows 10 Pro - Financial Publications - Press release shows wrong document |
-| 7339190 | New | Windows 11 Pro - Saint laurent page - Brand preview video fails to play when selected |
-| 7339174 | New | Iphone 11promax - Talent - The image in the ''Discover'' page under "Who we are" appears blurred |
-| 7339173 | New | Linux Fedora - Search - Document title is displayed as "-" instead of its actual title |
-| 7339168 | New | Windows 10 Pro - Search results page - Images in search results for "fashion" are blurred out |
-| 7339161 | New | Windows 11 Pro-Talent - Incorrect number of possible job positions |
-| 7339160 | **Rejected (DNFI)** | Windows 11 - Sustainability - "Vestiaire Collective" link opens a 404 page |
-| 7339159 | New | Windows11-Houses- Unable to scroll to search results at 100% zoom |
-| 7339147 | **Rejected (DNFI)** | macOS Sonoma 14.5 - Talent - APPLY for Decarbonation job opens "No results" page |
-| 7339145 | New | Windows 10 - Account creation - Creating an account reloads sign in interface |
-| 7339136 | **Rejected (DNFI)** | Windows 11 - Press Logo library - Searching "Saint Laurent" shows "No result." |
-| 7339131 | New | Windows 11 - Group - Facebook sharing icon in the News section opens an error page |
-| 7339130 | **Rejected (DNFI)** | macOS Sonoma 14.5 - Group - "internal policy" link opens a 404 page |
-| 7339123 | **Rejected (DNFI)** | macOS Sonoma 14.5 - Finance - Articles of association opens outdated April 2025 PDF |
-| 7339117 | New | Iphone 11pro max - Group - Group page image stay blurred and never load on mobile |
-| 7339116 | New | Samsung Galaxy A05 - Privacy Policy - Country-Specific Resident links are not opening |
-| 7339108 | **Rejected (DNFI)** | Windows 11 - Press News - "Last 3 months" filter shows news from 2016 to 2025 |
-| 7339093 | **Rejected (DNFI)** | macOS Sonoma 14.5 - Group - Founding year shown as 1963 instead of 1962 |
-| 7339070 | New | Windows 11 pro - Pomellato sales page - The content ... |
-| 7339064 | New | Windows11 - Search - The search displayed the same results for both "Bal..." queries |
-| 7339061 | New | Windows 11 Pro - Content Page - Images are not clickable on the Sustainability... |
-| 7339058 | **Rejected (DNFI)** | macOS Sonoma 14.5 - Talent - Job cards show Middle East locations under ... |
-| 7339057 | **Rejected (DNFI)** | Windows 11 - Sustainability - "Why develop an EP&L?" page never opens |
-| 7339054 | **Rejected (DNFI)** | Windows 11 - Finance - "Shareholders contacts" DISCOVER button opens a 404 page |
-| 7339004 | **Rejected (WAD)** | Techno Spark 50 5g - Footer - Social media icons are not working |
-
-## Nhận xét quan trọng
-
-- **13 / 28 issue đã bị reject** trong ~3 giờ đầu: 12 × `DNFI`, 1 × `WAD` (Works As Designed).
-  Tức là TTL đang reject rất nhanh, chủ yếu với: link 404, tài liệu cũ, "page không mở",
-  số liệu job không khớp, tin cũ.
-- Các nhóm **đã bị chiếm** (đừng báo nữa): ESG filter dropdown, search trả kết quả trùng nhau,
-  ảnh mờ, job count, APPLY no results, logo library search, 404 links, Facebook share icon,
-  brand preview video, blurred images, document title "-".
-- Các nhóm **dễ bị reject** (đúng như pattern DNFI ở trên): 404 chết, PDF/tài liệu lỗi thời,
-  "link không mở", số job không khớp.
-
-## Duplicate check cho bug đề xuất của mình
-
-**Bug:** `Windows 11 - Press - Older articles unreachable` (Press News chỉ 12 bài, không có
-pagination; `?page=2` vẫn trả dữ liệu).
-
-| Tiêu chí | Kết quả |
+| Status | Số lượng |
 |---|---|
-| Issue trùng nguyên văn? | **Không có** — không ai báo "thiếu pagination" / "không xem được tin cũ" |
-| Issue cùng khu vực? | **Có: 7339108** (Press News – filter "Last 3 months" hiện tin 2016–2025) → **đã bị Rejected (DNFI)** |
-| Rủi ro bị coi là permutation? | **Trung bình–cao**: cùng trang Press News, cùng chủ đề "danh sách tin + filter" |
-| Rủi ro "by design"? | **Cao**: trang có filter BY PERIOD (Last 3 months / 6 months / Last year), nên TTL có thể nói "dùng filter để xem tin cũ" |
+| New | 21 |
+| **Approved** | **6** |
+| Approved (WNF) | 1 |
+| Pending | 5 |
+| Rejected (DNFI) | 11 |
+| Rejected (WAD) | 3 |
 
-### Kết luận
+> Trước đó (14/12 21:15) là 28 issue. Trong ~12 giờ có **+20 issue** và **6 issue được approved**.
 
-- Nếu vẫn muốn nộp bug này: phải nhấn mạnh **thiếu control phân trang của toàn bộ archive**
-  (filter period tối đa chỉ 1 năm), kèm bằng chứng `?page=2` trả 12 tin cũ hơn → backend có phân
-  trang, UI không có đường tới. Và phải **confirm 3/3** trước.
-- Cân nhắc phương án an toàn hơn: tìm bug **không thuộc nhóm DNFI** (404 / tài liệu cũ / số liệu
-  job) và **chưa ai báo**. Ứng viên chưa bị chiếm:
-  1. Filter tài liệu theo loại **`webcasts`** ở `/en/finance/publications/` → trả **0 tài liệu**
-     trong khi loại này có trong danh sách filter.
-  2. **Language switcher** ở trang con (vd. `/en/finance/publications/`) chỉ trỏ về trang chủ
-     `/fr/`, `/it/`, `/cn/`, `/jp/` → mất ngữ cảnh trang đang xem.
-  3. **Period filter Press News trả danh sách y hệt nhau** cho Last 3/6/12 months
-     (nhưng đây gần với 7339108 đã bị reject → rủi ro duplicate).
+## Danh sách đầy đủ (mới → cũ)
 
-## Cách tự check lại trước khi submit
+| ID | Status | Type | Title |
+|---|---|---|---|
+| 7339676 | New | Visual | macOS Golden Gate 27.2.1 - Sustainability - Search sidebar overlaps EP&L page content |
+| 7339671 | New | Functional | Windows 11 Pro - Terms of use page - Hyperlink is not redirecting to intended destination |
+| 7339650 | New | Functional | Windows 11 Pro - ESG disclosure page - Filter Search Dropdown not Functioning |
+| 7339627 | New | Functional | Windows 11 Pro - 2017-2025 roadmap - Clicking "See more" button opens 404 |
+| 7339544 | New | Visual | Windows11-Sustainability - Duplicate "Sustainability Lead" on Governance page |
+| 7339450 | New | Functional | Iphone 17 - Website Navigation - Burger icon loops with close icon instead of opening menu |
+| 7339448 | New | Content | Windows11-Sustainability - Typo "whithin" instead of "within" in Brands section on Governance page |
+| 7339439 | New | Functional | Linux Fedora - Group - "Kering Foundation" page automatically switches from English to French |
+| 7339436 | New | Functional | Windows 11 - News - Clicking Instagram or YouTube username enters handle text in URL bar |
+| 7339393 | New | Functional | Windows 11 - News - Clicking on the PDF report button opens a 404 page |
+| 7339372 | New | Functional | Windows 10 Home - Regulated Information - "Other Information" filter shows other categories |
+| 7339366 | New | Functional | Windows 11 Pro - Qeelin - Clicking "X" logo opens "this account doesn't exist" |
+| 7339361 | New | Functional | Windows 11 - Press News - Browser Back button loops and keeps search filter applied |
+| 7339322 | New | Content | Windows 11 - Kering share & Dividend - 2024 interim dividend €4.00 in text but €2.00 in chart |
+| 7339304 | New | Content | Windows 11 - Finance Publications - Webcast dates differ from dates shown on webcast page |
+| 7339299 | New | Content | Windows11 - Discover Kering - "Kering at a glance" is missing from the landing page |
+| 7339292 | New | Functional | Tecno Spark 50 5g - Footer - TikTok icon not working |
+| 7339285 | New | Functional | Windows 11 - Finance Publications - "2025 Third Quarter Revenue" webcast shows Access denied |
+| 7339267 | New | Visual | Windows 11 Pro - Group history - Large empty white space below footer |
+| 7339223 | New | Functional | Windows 11 - Job filter - Filters stop working after resetting "South America" location |
+| 7339214 | **Rejected (WAD)** | Functional | Windows 11 Pro - ESG disclosure page - Filter Search Dropdown is not Functioning |
+| 7339202 | **Approved** | Functional | Windows 11 Pro - Search - A page opens that displays a "Page not found" error |
+| 7339198 | Rejected (DNFI) | Functional | macOS Sonoma 14.5 - Talent - South America link says 47 jobs but page lists 6 |
+| 7339197 | **Approved** | Content | Windows 10 Pro - Financial Publications - Press release shows wrong document |
+| 7339190 | **Approved** | Functional | Windows 11 Pro - Saint Laurent page - Brand preview video fails to play when selected |
+| 7339174 | **Approved (WNF)** | Visual | Iphone 11pro max - Talent - Image in "Discover" page under "Who we are" appears blurred |
+| 7339173 | **Approved** | Content | Linux Fedora - Search - Document title is displayed as "-" instead of its actual title |
+| 7339168 | **Rejected (WAD)** | Visual | Windows 10 Pro - Search results page - Images in search results for "fashion" are blurred out |
+| 7339161 | **Approved** | Functional | Windows 11 Pro - Talent - Incorrect number of possible job positions |
+| 7339160 | Rejected (DNFI) | Functional | Windows 11 - Sustainability - "Vestiaire Collective" link opens a 404 page |
+| 7339159 | **Approved** | Visual | Windows11 - Houses - Unable to scroll to search results at 100% zoom |
+| 7339147 | Rejected (DNFI) | Functional | macOS Sonoma 14.5 - Talent - APPLY for Decarbonation job opens "No results" page |
+| 7339145 | Pending | Functional | Windows 10 - Account creation - Creating an account reloads sign in interface |
+| 7339136 | Rejected (DNFI) | Functional | Windows 11 - Press Logo library - Searching "Saint Laurent" shows "No result." |
+| 7339131 | New | Functional | Windows 11 - Group - Facebook sharing icon in the News section opens an error page |
+| 7339130 | Rejected (DNFI) | Functional | macOS Sonoma 14.5 - Group - "internal policy" link opens a 404 page |
+| 7339123 | Rejected (DNFI) | Functional | macOS Sonoma 14.5 - Finance - Articles of association opens outdated April 2025 PDF |
+| 7339117 | Pending | Visual | Iphone 11pro max - Group - Group page image stays blurred and never loads on mobile |
+| 7339108 | Rejected (DNFI) | Functional | Windows 11 - Press News - "Last 3 months" filter shows news from 2016 to 2025 |
+| 7339093 | Rejected (DNFI) | Content | macOS Sonoma 14.5 - Group - Founding year shown as 1963 instead of 1962 |
+| 7339070 | Pending | Content | Windows 11 pro - Pomellato sales page - Content is not written in English |
+| 7339064 | Pending | Functional | Windows 11 - Search - Same results displayed for both "Balenciaga" and "Gucci" |
+| 7339061 | Pending | Functional | Windows 11 Pro - Content Page - Images are not clickable on the Sustainability page |
+| 7339058 | Rejected (DNFI) | Functional | macOS Sonoma 14.5 - Talent - Job cards show Middle East locations under region "Africa" |
+| 7339057 | Rejected (DNFI) | Functional | Windows 11 - Sustainability - "Why develop an EP&L?" page never opens (too many redirects) |
+| 7339054 | Rejected (DNFI) | Functional | Windows 11 - Finance - "Shareholders contacts" DISCOVER opens a 404 error page |
+| 7339004 | Rejected (WAD) | Functional | Techno Spark 50 5g - Footer - TikTok icon not working |
 
-1. Mở `https://platform.utest.com/testcycles/568581/issues`
-2. Ô **Search Title Only** → nhập từ khoá chính (vd. `press`, `pagination`, `older`, `webcasts`)
-3. Bấm **›** để sang trang 2 (danh sách chỉ ~25–28 issue nên check hết rất nhanh)
-4. Nếu thấy issue cùng hiện tượng → **+1** issue đó, ghi lại ID, **không** tạo mới
+## Bài học từ status
+
+**6 issue Approved** đều có đặc điểm chung: lỗi **cụ thể, một câu, thấy rõ trên UI, có ảnh** —
+`video không play` · `tiêu đề hiện "-"` · `số job sai` · `không scroll được` · `sai tài liệu` ·
+`trang 404`. → Report kiểu này dễ approved.
+
+**14 issue Rejected** chia 2 nhóm:
+- `DNFI` (11): link 404 lẻ, tài liệu cũ, "page không mở", đếm job, tin cũ, founding year, logo search
+- `WAD` (3): ESG filter dropdown, ảnh mờ trong search results, TikTok icon → **works as designed**
+
+## Quy trình tự check trước khi submit
+
+1. Mở `/testcycles/568581/issues`
+2. Ô **Search Title Only** → nhập danh từ chính của hiện tượng
+3. **Ctrl+F** trên danh sách + bấm pager `1 2` để quét hết 47 issue
+4. Gỡ filter `My Bugs Only` / `Include Resolved` / `Reset all filters` nếu đang bật
+5. Trùng → **+1 confirm** + dán ID vào Actual Result; chưa trùng mới tạo mới
 
 ---
 
-**Snapshot by:** MCP browser (uTest session) · **Thời điểm:** 2026-12-14 21:15
+**Snapshot by:** MCP browser · **15/12/2026**
