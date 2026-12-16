@@ -72,7 +72,7 @@ Nếu trùng hoặc vượt hạn mức → **không báo thêm**.
 | **Priority** | Critical (chặn hoàn toàn) / High (chặn luồng chính) / Medium (có workaround) / Low (thẩm mỹ) |
 | **Source** | Structured (theo test case) / Exploratory (tự do) |
 
-Title: `Device - Area - Issue` — **≤ 50 ký tự**, đếm ký tự trước khi nộp.
+Title: `Device - Area - Issue` — **≤ 80 ký tự**, đếm ký tự trước khi nộp.
 
 ### Step 6: Kiểm tra bằng chứng
 
@@ -89,7 +89,7 @@ Trả về một trong hai:
 ```
 BÁO BUG
 - Type / Frequency / Priority / Source
-- Title (≤50 ký tự, đã đếm)
+- Title (≤80 ký tự, đã đếm)
 - Lý do trong scope
 - Bằng chứng còn thiếu
 ```

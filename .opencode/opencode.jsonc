@@ -18,6 +18,23 @@
         "timeout": {
           "startup": 120000
         }
+      },
+      // Playwright MCP: automation đầy đủ (click/type/snapshot/screenshot/console/network).
+      // Dùng Chrome có sẵn nên không cần tải Chromium. Profile persistent, tách riêng với chrome-devtools.
+      "playwright": {
+        "type": "local",
+        "command": [
+          "npx",
+          "-y",
+          "@playwright/mcp@latest",
+          "--browser",
+          "chrome",
+          "--viewport-size",
+          "1920x1080"
+        ],
+        "timeout": {
+          "startup": 180000
+        }
       }
     }
   },

@@ -43,33 +43,39 @@ các cycle Academy (reject `DNFI`).
 
 ---
 
-## 1. Title — BẮT BUỘC đúng format VÀ ≤ 50 KÝ TỰ
+## 1. Title — BẮT BUỘC đúng format VÀ ≤ 80 KÝ TỰ
 
 **Format:** `Device Name - Area - Issue Description`
 
 **PC/Laptop cycles:** `Operating System - Area - Issue Description`
 (ví dụ `Windows 11 - Search - Calendar resets after selecting dates`)
 
-**Giới hạn cứng:** 50 ký tự. ĐẾM KÝ TỰ trước khi paste vào form.
+**Giới hạn:** **80 ký tự** (form uTest cho tối đa 100; bug `7335267` đã Approved với title
+88 ký tự). ĐẾM KÝ TỰ trước khi paste vào form.
+
+> Chi tiết đầy đủ về ngân sách ký tự, bảng tra theo Device × Area và thứ tự rút gọn:
+> xem skill **`utest-title`**.
 
 ### Công thức phân bổ ký tự
 
 ```
-len(Issue) ≤ 44 − len(Device) − len(Area)
+len(Issue) ≤ 74 − len(Device) − len(Area)
 ```
 
 | Area | Prefix (Device + Area + " - ") | Còn cho Issue |
 |------|-------------------------------|---------------|
-| PDP (3) | 18 | 32 |
-| Shop (4) | 19 | 31 |
-| Cart (4) | 19 | 31 |
-| Search (6) | 21 | 29 |
-| Coupons (7) | 22 | 28 |
-| Checkout (8) | 23 | 27 |
+| PDP (3) | 18 | 62 |
+| Shop (4) | 19 | 61 |
+| Cart (4) | 19 | 61 |
+| Search (6) | 21 | 59 |
+| Coupons (7) | 22 | 58 |
+| Checkout (8) | 23 | 57 |
+
+*(Bảng tính cho `iPhone 15` = 9 ký tự. Bảng tra đủ 4 device: xem skill `utest-title`.)*
 
 **Lưu ý:** Nếu device name dài hơn (ví dụ `Samsung Galaxy S23` = 18 ký tự), Issue bị trừ thêm 9 ký tự nữa.
 
-### Thứ tự rút gọn (khi quá 50 ký tự)
+### Thứ tự rút gọn (khi quá 80 ký tự)
 
 1. **Dùng Area ngắn nhất vẫn đúng**: `Shop` / `Cart` / `PDP` / `Coupons` / `Login` / `Search`
    - Tránh: `Navigation Flow`, `Registration Flow`, `Product Details Page`
@@ -79,14 +85,14 @@ len(Issue) ≤ 44 − len(Device) − len(Area)
 4. **Chi tiết đầy đủ ĐỔ VÀO BODY** — title chỉ cần nhận diện được bug
 5. **KHÔNG** viết tắt khó hiểu: `BB stays on Shop pg`, `PDP→Shop btn stuck`
 
-### Ví dụ đạt (≤50 ký tự)
+### Ví dụ đạt (≤80 ký tự)
 
 ```
 ✓ iPhone 15 - Shop - Back button stays, not working                 (49)
 ✓ iPhone 15 - Coupons - Categories do not respond                   (47)
-✓ iPhone 15 - Cart - Total not updated after quantity change        (49)
-✓ iPhone 15 - PDP - Price differs from search results               (48)
-✓ iPhone 15 - Search - Infinite loading after searching "sneakers"  (50)
+✓ iPhone 15 - Cart - Total not updated after quantity change        (58)
+✓ iPhone 15 - PDP - Price differs from search results               (51)
+✓ iPhone 15 - Search - Infinite loading after searching "sneakers"  (64)
 ```
 
 ### Ví dụ sai
@@ -107,7 +113,7 @@ len(Issue) ≤ 44 − len(Device) − len(Area)
 
 | Ô | Cách chọn |
 |---|---|
-| **Issue Title** | Đúng format + ≤ 50 ký tự (mục 1) |
+| **Issue Title** | Đúng format + ≤ 80 ký tự (mục 1) |
 | **Type** | `Crash` (đơ/tự đóng) · `Functional` (nút/tính năng không hoạt động) · `Performance` (chậm, loading vô hạn) · `Visual` (sai hình/layout/chữ bị cắt) · `Content` (sai chính tả/nội dung/giá niêm yết) |
 | **Frequency** | `Every Time` (3/3) · `Occasionally` (2/3 hoặc trung gian) · `Hardly Ever` · `Once` — **KHÔNG** khai `Every Time` khi chưa repro 3/3 |
 | **Priority** | `Critical` (crash / chặn mua hàng / mất dữ liệu) · `High` (toàn bộ tính năng chết) · `Medium` (hỏng một phần, có workaround) · `Low` (thẩm mỹ) |
@@ -242,7 +248,7 @@ Khi cycle yêu cầu `.chls` / `.chlz` thay cho device log:
 
 - [ ] **Đã quét Issues List của cycle** (bước 0): search + Ctrl+F + hết các trang, kể cả issue
       Rejected — và đã ghi dòng `Duplicate check: …` trong body
-- [ ] **Title** đúng format `Device - Area - Issue` VÀ ≤ 50 ký tự
+- [ ] **Title** đúng format `Device - Area - Issue` VÀ ≤ 80 ký tự
 - [ ] Đã **đếm ký tự** của title
 - [ ] **Type** đã chọn đúng (Crash / Functional / Performance / Visual / Content)
 - [ ] **Frequency** khớp với tỉ lệ repro thật (Every Time = 3/3)

@@ -53,7 +53,7 @@ Bắt buộc có:
 | High-Value Bug Targets | Lỗi đáng báo nhất |
 | Out of Scope | Danh sách rõ ràng, kèm lý do |
 | Do NOT / Do | Hai danh sách đối lập |
-| Title Format | `Device - Area - Issue` (≤50 ký tự) |
+| Title Format | `Device - Area - Issue` (≤80 ký tự) |
 | Workspace Files | Bảng file trong cycle |
 | Status / Timeline | Trạng thái từng mục + mốc thời gian |
 

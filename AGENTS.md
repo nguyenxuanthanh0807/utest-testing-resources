@@ -9,11 +9,19 @@ This is a **uTest testing workspace** for managing test cycles, bug reports, and
 ```
 testing-resources/
 ├── .opencode/              # OpenCode configuration
-│   ├── skills/             # Skills for OpenCode
-│   │   └── utest-bug-reporting/
+│   ├── skills/             # Skills for OpenCode (mirror của skills/)
+│   │   ├── utest-bug-reporting/
+│   │   ├── utest-title/
+│   │   ├── utest-test-case/
+│   │   ├── utest-test-plan/
+│   │   └── utest-triage/
 │   └── plan/               # Plan files
 ├── skills/                 # Source skills (git tracked)
-│   └── utest-bug-reporting/
+│   ├── utest-bug-reporting/
+│   ├── utest-title/        # Ngân sách 80 ký tự cho Issue Title
+│   ├── utest-test-case/
+│   ├── utest-test-plan/
+│   └── utest-triage/
 ├── Academy/                # uTest Academy learning materials
 ├── cycles/                 # Test cycles
 │   └── <cycle-name>/
@@ -41,7 +49,7 @@ testing-resources/
 ### When logging a bug:
 
 1. **Use the skill:** `skills/utest-bug-reporting/SKILL.md`
-2. **Follow title format:** `Device Name - Area - Issue Description` (≤50 chars)
+2. **Follow title format:** `Device Name - Area - Issue Description` (≤80 chars — see `skills/utest-title/SKILL.md`)
 3. **Fill all form fields:** Type, Frequency, Priority, Source, Environment
 4. **Write body:** Environment, Steps, Expected, Actual, Reproducibility
 5. **Attach 3 files:** Screenshot (highlighted) + Video (no noise) + Log (PII blurred)
@@ -49,7 +57,7 @@ testing-resources/
 
 ## Bug Report Format
 
-### Title (≤50 characters)
+### Title (≤80 characters)
 ```
 Device Name - Area - Issue Description
 ```
@@ -103,7 +111,7 @@ Attachments:
 ### Do:
 - Use 3uTools for iOS device logs (approved by TTL)
 - Blur PII in all attachments
-- Follow title format (≤50 chars)
+- Follow title format (≤80 chars)
 - Attach 3 files per bug report
 - Respond to TTL within 48 hours
 - Be honest about tools used
