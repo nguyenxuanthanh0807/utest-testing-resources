@@ -125,6 +125,9 @@ Gạch đầu dòng trải nghiệm thật để khỏi quên (tự diễn đạ
 - **Không submit thêm gì**; theo dõi Reviews/Issues/Test Cases + thông báo.
 
 ### 17/12 — buffer (trước 16:00)
+- **Announcement Anmol Kuchhal (TE):** Academy team check toàn bộ new + pending work **hôm nay và
+  ngày mai (17–18/12)**; muốn vào cycle Academy thứ Hai/Tuesday tuần sau → mở Academy page và
+  **sign up lại Challenge course**.
 - Kiểm tra lần cuối trạng thái test case + trả lời comment TTL nếu có.
 
 ## Ghi chú rủi ro

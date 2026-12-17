@@ -44,6 +44,14 @@ thuộc 2 category khác nhau**. Tổng ảnh tối thiểu **≥ 13**.
 - Không report thêm bug (đã đủ 1 approved; bản nháp Press pagination để đó, không submit).
 - Không mở ticket mới — chỉ theo dõi comment TTL trong cycle.
 
+## Announcement 17/12/2026 — Anmol Kuchhal (TE)
+
+- Academy team sẽ **check toàn bộ new + pending work hôm nay và ngày mai (17–18/12)** → test case
+  `#12641992` đang `Pending` có thể được duyệt trong đợt này.
+- Muốn tham gia cycle Academy **thứ Hai/Tuesday tuần sau** → mở Academy page và **sign up lại
+  Challenge course** (sau khi cycle #568581 đóng 17/12 16:00).
+- Việc cần làm: theo dõi test case + comment TTL; sign up lại Challenge course trên Academy page.
+
 ## Bài học rút ra (điền sau khi xong cycle)
 
 - 

@@ -198,6 +198,26 @@ Công thức (ngân sách mặc định 80 ký tự — xem `skills/utest-title/
 | 2026-12-16 02:57 | Bug #7339772 **Approved** — đủ điều kiện bug |
 | 2026-12-16 | Test case `Pending` — theo dõi TTL duyệt; **không submit thêm gì** |
 | 2026-12-17 16:00 | Cycle đóng — kiểm tra lần cuối, trả lời comment TTL nếu có |
+| 2026-12-17 | **Announcement từ Anmol Kuchhal (TE):** Academy team sẽ check toàn bộ work mới + pending **hôm nay và ngày mai (17–18/12)** → test case `Pending` có thể được duyệt trong đợt này. Muốn tham gia cycle Academy **thứ Hai/Tuesday tuần sau** → mở Academy page và **sign up lại Challenge course**. |
+
+## Announcement — 17/12/2026 (Anmol Kuchhal, TE)
+
+> Hello Academy Testers,
+>
+> Thank you for participating in the Academy cycle of this week.
+>
+> The Academy team will check on all new and pending work today and tomorrow. To participate
+> in an Academy cycle next Monday or Tuesday, please open the Academy page and sign up for
+> the Challenge course again.
+>
+> Happy testing & learning.
+
+**Việc cần làm:**
+
+- [ ] Theo dõi test case `#12641992` (Status `Pending`) hôm nay + ngày mai — trả lời comment TTL
+      trong 48h nếu có (không mở ticket mới).
+- [ ] Sau khi cycle đóng (17/12 16:00): mở Academy page → **sign up lại Challenge course**
+      nếu muốn vào cycle Academy thứ Hai/Tuesday tuần sau.
 
 
 ## Resources
@@ -211,4 +231,4 @@ Công thức (ngân sách mặc định 80 ký tự — xem `skills/utest-title/
 ---
 
 **Created:** 2026-12-14
-**Last Updated:** 2026-12-16
+**Last Updated:** 2026-12-17
