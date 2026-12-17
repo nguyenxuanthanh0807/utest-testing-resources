@@ -18,7 +18,7 @@ uTest Academy là chương trình đào tạo của uTest/Applause, gồm các *
 | 2 | Computer Testing | Phải pass cycle 1 | ⚪ Chưa mở |
 | 3 | Mobile Device Testing | Phải pass cycle 2 | ⚪ Chưa mở |
 | 4 | Charles Proxy Testing | Phải pass cycle 3 | ⚪ Chưa mở |
-| 5 | Academy Challenge (cycle #568581 — kering.com) | Phải pass cycle 4 | 🟢 **ĐANG TEST** (deadline 17/12/2026 16:00) |
+| 5 | Academy Challenge (cycle #568581 — kering.com) | Phải pass cycle 4 | 🟡 **Đã submit 15/12** — bug approved, test case chờ TTL duyệt (đóng 17/12 16:00) |
 | 6 | Academy All Stars | **Chỉ được mời** (phải pass cả 5 cycle trước + report chất lượng cao) | ⚪ Chưa mở |
 
 ## 💰 Lợi ích tham gia Academy
@@ -42,6 +42,7 @@ uTest Academy là chương trình đào tạo của uTest/Applause, gồm các *
 | `guide-academybugs-practice.md` | 🌐 Hướng dẫn luyện tìm bug và viết bug report trên AcademyBugs.com |
 | `guide-quality-reputation-communication.md` | ⭐ Uy tín tester · lỗi report thường gặp · xử lý bất đồng · giao tiếp chuyên nghiệp |
 | `guide-functional-testing.md` | 🧪 Functional Testing · SDLC · Manual/Automation · phương pháp và kỹ thuật test |
+| `guide-localization-testing.md` | 🌍 Localization Testing · L10N/T9N/I18N/G11N · 6 issue types · quy trình uTest Localization |
 | `01-introduction-to-testing.md` | Chi tiết cycle #563984 (Under Armour VN) |
 | `progress-cycle-563984.md` | 📔 Nhật ký test + findings + TODO (cập nhật hàng ngày) |
 | `02…06-*.md` | Khung sổ cho 5 cycle còn lại |
