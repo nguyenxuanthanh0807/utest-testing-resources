@@ -30,7 +30,7 @@ Không lưu file, không gửi đi đâu.
 - [ ] Thẻ là **VietinBank VISA DEBIT** (không phải thẻ nội địa Napas)
 - [ ] Thẻ **còn hạn ít nhất 12 tháng** — PI bị giữ 1 năm, thẻ hết hạn giữa chừng phải làm lại
 - [ ] Thẻ **đã kích hoạt** và dùng được bình thường
-- [ ] Thẻ **chưa từng nộp cho Meta/Facebook** (nộp trùng = invalidate)
+- [x] Thẻ **chưa từng nộp cho Meta/Facebook** (nộp trùng = invalidate) — xác nhận 2026-12-17: dự án Meta đầu tiên
 - [ ] Tên trên thẻ khớp với thông tin bạn sẽ khai trong file
 - [ ] Có app **VietinBank eBanking** đăng nhập được
 

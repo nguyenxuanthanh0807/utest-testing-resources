@@ -217,7 +217,7 @@ Thông báo mời **vào waitlist** cho 1 test case của cycle Meta Passive PI 
 | Mastercard **hoặc** Visa | **Visa** | ✅ |
 | Không phải virtual card Citi | Thẻ vật lý VietinBank | ✅ |
 | Quốc tế + online | Cần tự xác nhận đã bật trong app | ⚠️ Kiểm tra lại |
-| Chưa từng nộp Meta | Chưa upload file nào ở cycle này | ✅ (nhưng nếu đã nộp ở cycle Meta khác thì **không dùng lại**) |
+| Chưa từng nộp Meta | ✅ Xác nhận 2026-12-17: **chưa từng nộp**, đây là dự án Meta đầu tiên | ✅ Dùng thẻ `1338` được |
 
 **Việc cần làm trước khi slot mở:**
 
