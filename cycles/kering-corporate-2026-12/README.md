@@ -116,7 +116,8 @@ Chỉ sau khi test case submit xong mới explore tự do và report bug theo Fo
 | Mobile | `Device Name - Area - Issue Description` | `iPhone 15 - Job search - Filter returns jobs from other region` |
 
 Title sau khi ghép prefix: `Windows 11 - ` = 13 ký tự, `iPhone 15 - ` = 12 ký tự.
-Công thức: `len(Issue) ≤ 50 − 13 − len(Area)` (PC).
+Công thức (ngân sách mặc định 80 ký tự — xem `skills/utest-title/SKILL.md`):
+`len(Issue) ≤ 80 − 13 − len(Area)` (PC). Nếu cycle ghi rõ ≤50 thì theo cycle.
 
 ## Workspace Files
 
@@ -156,8 +157,14 @@ Công thức: `len(Issue) ≤ 50 − 13 − len(Area)` (PC).
 ## Bugs Found
 
 | # | Title | Type | Priority | Status |
-|---|-------|------|----------|--------|
-| 1 | `Windows 11 - Press - Older articles unreachable` (47) | Functional | Medium | 🟡 Draft — cần repro 3/3 thủ công + check duplicate; report: `bug-01-press-pagination/report.md` |
+|---|---|---|---|---|
+| 1 | `Windows 11 - Agenda - Shows news not events` (**#7339772**) | Functional | Medium | ✅ **Approved** (16/12 02:57) — `bug-01-agenda-news-not-events/report.md` |
+| — | `Windows 11 - Press - Older articles unreachable` (47) | Functional | Medium | ⚪ Draft, **không submit** (đã đủ bug approved) — `bug-01-press-pagination/report.md` |
+
+- Bug approved #7339772 báo qua nút **Report Issue** (Source: Exploratory) — tìm thấy ở block
+  **Agenda** trong **Sustainability** (step 7).
+- Cycle chỉ cần **1 bug approved** và đã có → **dừng săn bug, không submit thêm** (tránh
+  duplicate/reject).
 
 ## Test Case
 
@@ -165,26 +172,32 @@ Công thức: `len(Issue) ≤ 50 − 13 − len(Area)` (PC).
 |---|---|
 | Slot claimed (`Windows 11 Home - Chrome`) | ✅ |
 | Test case claimed (`#12641992`) | ✅ |
-| Executed (10 step) | ⬜ |
-| Ảnh upload đủ (≥ 13) | ⬜ |
-| Submitted (Submit Results + Finish) | ⬜ |
-| Approved | ⬜ |
+| Executed (10 step) | ✅ |
+| Ảnh upload đủ (step 3–9 + ảnh review) | ✅ |
+| Submitted (Submit Results + Finish) | ✅ 15/12 — Results `Passed`, Time Spent `02:00` |
+| Approved (TTL duyệt) | ⏳ **Pending** |
 
 > **Cấu trúc step thật (khác bản 14-step cũ):** 1 ToU/AI · 2 Academy Notes · 3 About screen ·
 > 4 Group · 5 Houses · 6 Talent · 7 Sustainability · 8 Finance · 9 Press · 10 Review.
 > Mỗi nav cần **≥ 2 ảnh thuộc 2 category khác nhau**. Chi tiết: `test-case.md`.
+
+### Điều kiện pass cycle
+
+| Yêu cầu | Trạng thái |
+|---|---|
+| 1 bug approved | ✅ #7339772 |
+| 1 test case approved | ⏳ chờ TTL duyệt (đã submit 15/12) |
 
 ## Timeline
 
 | Date | Activity |
 |---|---|
 | 2026-12-14 18:15 | Scope added — test URL `kering.com/en` |
-| 2026-12-14 | Workspace + test plan prepared |
-| 2026-12-14 | `test-case.md` viết lại khớp 10 step thật + tạo `run-log.md` |
-| 2026-12-14 tối | Execute step 1–6 (ToU, Notes, About, Group, Houses, Talent) |
-| 2026-12-15 | Execute step 7–9 (Sustainability, Finance, Press) + soi bug |
-| 2026-12-16 | Step 10 review → Submit Results → Finish; submit 1 bug |
-| 2026-12-17 16:00 | Cycle đóng — buffer trả lời info request |
+| 2026-12-14 | Workspace + test plan prepared; `test-case.md` viết lại khớp 10 step thật + tạo `run-log.md` |
+| 2026-12-15 | Chạy đủ 10 step, upload ảnh step 3–9, viết review (Submit 16:33) → **Submit Results + Finish** (`Passed`, `02:00`); report bug #7339772 |
+| 2026-12-16 02:57 | Bug #7339772 **Approved** — đủ điều kiện bug |
+| 2026-12-16 | Test case `Pending` — theo dõi TTL duyệt; **không submit thêm gì** |
+| 2026-12-17 16:00 | Cycle đóng — kiểm tra lần cuối, trả lời comment TTL nếu có |
 
 
 ## Resources
@@ -198,4 +211,4 @@ Công thức: `len(Issue) ≤ 50 − 13 − len(Area)` (PC).
 ---
 
 **Created:** 2026-12-14
-**Last Updated:** 2026-12-14
+**Last Updated:** 2026-12-16

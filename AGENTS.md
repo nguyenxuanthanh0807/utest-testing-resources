@@ -11,6 +11,7 @@ testing-resources/
 ├── .opencode/              # OpenCode configuration
 │   ├── skills/             # Skills for OpenCode (mirror của skills/)
 │   │   ├── utest-bug-reporting/
+│   │   ├── utest-bug-hunt/
 │   │   ├── utest-title/
 │   │   ├── utest-test-case/
 │   │   ├── utest-test-plan/
@@ -18,6 +19,7 @@ testing-resources/
 │   └── plan/               # Plan files
 ├── skills/                 # Source skills (git tracked)
 │   ├── utest-bug-reporting/
+│   ├── utest-bug-hunt/     # Săn bug: đối chứng, by-design, evidence gate
 │   ├── utest-title/        # Ngân sách 80 ký tự cho Issue Title
 │   ├── utest-test-case/
 │   ├── utest-test-plan/
@@ -48,6 +50,7 @@ testing-resources/
 
 ### When logging a bug:
 
+0. **Hunt & qualify first:** `skills/utest-bug-hunt/SKILL.md` (Phase 0 issues dump → paired comparison → by-design test → evidence gate)
 1. **Use the skill:** `skills/utest-bug-reporting/SKILL.md`
 2. **Follow title format:** `Device Name - Area - Issue Description` (≤80 chars — see `skills/utest-title/SKILL.md`)
 3. **Fill all form fields:** Type, Frequency, Priority, Source, Environment

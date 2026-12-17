@@ -10,6 +10,8 @@ testing-resources/
 │   ├── utest-bug-reporting/     # Skill: Hướng dẫn log bug uTest
 │   ├── utest-test-case/         # Skill: tạo test case + workspace cycle
 │   ├── utest-test-plan/         # Skill: lập test plan cho cycle
+│   ├── utest-title/             # Skill: viết & soát Issue Title (≤80 ký tự)
+│   ├── utest-bug-hunt/          # Skill: săn bug có đối chứng, tối ưu approval rate
 │   └── utest-triage/            # Skill: phân loại trước khi báo bug
 │       └── SKILL.md
 ├── Academy/                     # Tài liệu uTest Academy (tiếng Việt)
@@ -99,6 +101,8 @@ Trước khi submit, kiểm tra:
 | `utest-test-case` | `skills/utest-test-case/SKILL.md` | Tạo workspace cycle + `test-case.md` từ brief |
 | `utest-test-plan` | `skills/utest-test-plan/SKILL.md` | Lập `test-plan.md` cho cycle nhiều vùng |
 | `utest-triage` | `skills/utest-triage/SKILL.md` | Phân loại trước khi báo bug, chặn báo sai |
+| `utest-title` | `skills/utest-title/SKILL.md` | Viết & soát Issue Title trong ngân sách 80 ký tự |
+| `utest-bug-hunt` | `skills/utest-bug-hunt/SKILL.md` | Săn bug theo cặp đối chứng + by-design test + evidence gate (kèm `TEACHING-GUIDE.md`) |
 
 > Bản adapt từ NUS QA template (`test-case-generate`, `test-plan-create`, `test-triage`),
 > đã bỏ phần automation vì uTest cấm tự động hoá app của khách.

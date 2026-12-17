@@ -43,6 +43,7 @@ uTest Academy là chương trình đào tạo của uTest/Applause, gồm các *
 | `guide-quality-reputation-communication.md` | ⭐ Uy tín tester · lỗi report thường gặp · xử lý bất đồng · giao tiếp chuyên nghiệp |
 | `guide-functional-testing.md` | 🧪 Functional Testing · SDLC · Manual/Automation · phương pháp và kỹ thuật test |
 | `guide-localization-testing.md` | 🌍 Localization Testing · L10N/T9N/I18N/G11N · 6 issue types · quy trình uTest Localization |
+| `guide-bug-hunting.md` | 🎯 Kinh nghiệm săn bug từ skill `utest-bug-hunt`: paired comparison, by-design test, evidence gate, case Kering |
 | `01-introduction-to-testing.md` | Chi tiết cycle #563984 (Under Armour VN) |
 | `progress-cycle-563984.md` | 📔 Nhật ký test + findings + TODO (cập nhật hàng ngày) |
 | `02…06-*.md` | Khung sổ cho 5 cycle còn lại |

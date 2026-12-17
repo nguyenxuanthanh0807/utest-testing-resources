@@ -10,18 +10,19 @@
 |---|---|
 | Slot claimed (`Computer - Any browser`) | ✅ |
 | Test case claimed (`#12641992`) | ✅ |
-| Steps 1–3 | ⬜ |
-| Steps 4–9 (6 nav) | ⬜ |
-| Step 10 (review) | ⬜ |
-| Ảnh đã upload đủ (≥ 13) | ⬜ |
-| **Submit Results + Finish** | ⬜ |
-| Bug report (cần 1 approved) | ⬜ |
+| Steps 1–3 | ✅ |
+| Steps 4–9 (6 nav) | ✅ |
+| Step 10 (review) | ✅ (review đã Submit, ảnh 15/12 16:33) |
+| Ảnh đã upload đủ | ✅ |
+| **Submit Results + Finish** | ✅ 15/12 — Results `Passed`, Time Spent `02:00` |
+| TTL duyệt test case | ⏳ **Pending** |
+| Bug report (cần 1 approved) | ✅ **#7339772 Approved** |
 
 ## Time Tracking
 
 | Step | Bắt đầu | Kết thúc | Phút |
 |---|---|---|---|
-| 1 — ToU + AI Guidelines | | | |
+| 1 — ToU + AI Guidelines | (15/12) | | |
 | 2 — Academy Notes | | | |
 | 3 — About screen | | | |
 | 4 — Group | | | |
@@ -31,30 +32,35 @@
 | 8 — Finance | | | |
 | 9 — Press | | | |
 | 10 — Review | | | |
-| **TỔNG** | | | **0** |
+| **TỔNG** | | | **120** |
 
-> Nhập tổng này vào ô *Time Spent* khi bấm **Submit Results**. Nếu quay lại sửa/repro bug thì
-> cộng thêm vào đúng step phát sinh.
+> Breakdown từng step không ghi lại; **tổng thật đã nhập trên uTest: `02:00` (120 phút)**, Run Date
+> `12/15/26`. Từ giờ không sửa Time Spent nữa.
 
 ## Evidence Matrix
 
+> Thực tế trên uTest: ảnh được upload với tên mặc định `image.png` (không đổi tên theo quy ước
+> `tc-12641992-...`), dung lượng ghi nhận từng ảnh bên dưới. Tất cả đã upload **trước khi submit**.
+
 | Step | Ảnh 1 | Ảnh 2 | Đã upload | Status |
 |---|---|---|---|---|
-| 3 | `step03-about-winver.png` | — (min 1) | ⬜ | ⬜ |
-| 4 Group | `step04-group-01-discover.png` | `step04-group-02-news.png` | ⬜ | ⬜ |
-| 5 Houses | `step05-houses-01-landing.png` | `step05-houses-02-<brand>.png` | ⬜ | ⬜ |
-| 6 Talent | `step06-talent-01-life-at-kering.png` | `step06-talent-02-job-offers.png` | ⬜ | ⬜ |
-| 7 Sustainability | `step07-sustainability-01-made-to-matter.png` | `step07-sustainability-02-ep-l.png` | ⬜ | ⬜ |
-| 8 Finance | `step08-finance-01-kering-share.png` | `step08-finance-02-publications.png` | ⬜ | ⬜ |
-| 9 Press | `step09-press-01-resources.png` | `step09-press-02-news-or-logo-library.png` | ⬜ | ⬜ |
+| 3 | `image.png` (34 KB) — About screen | — (min 1) | ✅ | ✅ Pass |
+| 4 Group | `image.png` (1 MB) | `image.png` (431 KB) | ✅ | ✅ Pass |
+| 5 Houses | `image.png` (2 MB) | `image.png` (320 KB) | ✅ | ✅ Pass |
+| 6 Talent | `image.png` (322 KB) | `image.png` (1 MB) | ✅ | ✅ Pass |
+| 7 Sustainability | `image.png` (402 KB) | `image.png` (475 KB) | ✅ | ✅ Pass |
+| 8 Finance | `image.png` (735 KB) | `image.png` (156 KB) | ✅ | ✅ Pass |
+| 9 Press | `image.png` (758 KB) | `image.png` (748 KB) | ✅ | ✅ Pass |
+| 10 Review | `screencapture-...-reviews-2026-12-15-16_33_25.png` (454 KB) | — | ✅ | ✅ Done |
 
-Prefix đầy đủ: `tc-12641992-` + tên ở bảng trên. Ảnh lưu trong `evidence/`.
+Ảnh gốc không lưu trong `evidence/` (nằm trên uTest) — nếu muốn giữ bản sao thì tải lại từ uTest
+trước khi cycle đóng.
 
 ## Findings Log
 
 | # | Step | Hiện tượng | Loại | Repro | Quyết định |
 |---|---|---|---|---|---|
-| F1 | | | | /3 | |
+| F1 | 7 — Sustainability | Trong block **Agenda**, bấm **SEE MORE** → trang Agenda hiển thị **news thay vì events** | Functional | Every Time | ✅ **Đã báo #7339772 — Approved** (16/12 02:57) |
 | F2 | | | | /3 | |
 | F3 | | | | /3 | |
 
@@ -65,26 +71,26 @@ trùng issue đã có.
 
 ## Bug Report Tracker (tối đa 3)
 
-| # | Title (≤ 50 ký tự) | Type | Priority | Issue ID | Status |
+| # | Title | Type | Priority | Issue ID | Status |
 |---|---|---|---|---|---|
-| 1 | | | | | ⬜ Draft |
-| 2 | | | | | ⬜ Draft |
-| 3 | | | | | ⬜ Draft |
+| 1 | `Windows 11 - Agenda - Shows news not events` | Functional | Medium | **#7339772** | ✅ **Approved** (16/12 02:57) |
+| 2 | — không báo thêm — | | | | |
+| 3 | — không báo thêm — | | | | |
 
-Mỗi bug cần: `cycles/kering-corporate-2026-12/bug-XX-<slug>/report.md` + screenshot khung đỏ +
-`.mp4` + console `.txt`. Template: `bug-report-template.md`.
+Bug đã đủ điều kiện cycle (1 approved) → **dừng săn bug**, không report thêm để tránh duplicate/reject.
+Report gốc: `bug-01-agenda-news-not-events/report.md`.
 
 ## Step 10 — Review (tự viết, không AI)
 
 | Việc | Trạng thái |
 |---|---|
-| Học course *Tester Review* | ⬜ |
-| Học course *The Impact of AI on uTesters* | ⬜ |
-| Xem `Review_Example.jpg` | ⬜ |
-| Bấm **Write a Review** | ⬜ |
-| Trả lời đủ câu hỏi (tiếng Anh, lời của mình) | ⬜ |
-| **Submit** trên trang review | ⬜ |
-| Bấm **Done** ở step 10 | ⬜ |
+| Học course *Tester Review* | ✅ |
+| Học course *The Impact of AI on uTesters* | ✅ |
+| Xem `Review_Example.jpg` | ✅ |
+| Bấm **Write a Review** | ✅ |
+| Trả lời đủ câu hỏi (tiếng Anh, lời của mình) | ✅ |
+| **Submit** trên trang review | ✅ 15/12 16:33 (có screenshot) |
+| Bấm **Done** ở step 10 | ✅ |
 
 Gạch đầu dòng trải nghiệm thật để khỏi quên (tự diễn đạt lại khi viết):
 - Nav nào rõ nhất, nav nào phải bấm thử mới hiểu
@@ -95,27 +101,31 @@ Gạch đầu dòng trải nghiệm thật để khỏi quên (tự diễn đạ
 
 ## Submission Checklist
 
-- [ ] Tất cả step 1–10 đã có status **Pass** (hoặc **Fail + issue ID**)
-- [ ] Không còn step nào `Pending`
-- [ ] Ảnh đã upload và **mở lại kiểm tra** từng file (đúng ảnh, không blank)
-- [ ] Time spent = tổng ở bảng trên
-- [ ] Bấm **Submit Results** → **Finish**
-- [ ] Chụp lại màn hình xác nhận đã submit (lưu `evidence/tc-12641992-submitted.png`)
-- [ ] Trả lời info request trong **48h** nếu TTL hỏi
+- [x] Tất cả step 1–10 đã có status Pass/Done
+- [x] Không còn step nào Pending
+- [x] Ảnh đã upload (step 3–9 + ảnh review step 10)
+- [x] Time spent = `02:00` (120 phút) — đã nhập
+- [x] Bấm **Submit Results** → **Finish** (15/12)
+- [x] Ảnh xác nhận submit: screenshot Reviews 15/12 16:33 (đính kèm step 10)
+- [ ] Theo dõi TTL duyệt test case (`Status: Pending`) và trả lời info request nếu có
 
 ## Nhật ký theo ngày
 
-### 14/12 (tối) — mục tiêu: step 1–6
-- 
+### 14/12 (tối) — chuẩn bị
+- Nhận scope kering.com/en; hoàn thiện workspace + test plan.
 
-### 15/12 — mục tiêu: step 7–9 + soi bug
-- 
+### 15/12 — thực thi + submit test case
+- Chạy đủ 10 step, upload ảnh step 3–9, viết review và **Submit** (16:33), bấm Done step 10.
+- **Submit Results** + Finish: Results `Passed`, Time Spent `02:00`.
+- Report bug **#7339772** (Agenda shows news not events) qua Report Issue (Exploratory).
 
-### 16/12 — mục tiêu: review + submit
-- 
+### 16/12 — bug approved
+- 02:57 — bug #7339772 chuyển **Approved** (Functional · Medium · Every Time · Windows 11 Home - Chrome).
+- Test case #12641992: Results `Passed`, Status `Pending` — chờ TTL duyệt.
+- **Không submit thêm gì**; theo dõi Reviews/Issues/Test Cases + thông báo.
 
-### 17/12 — buffer
--
+### 17/12 — buffer (trước 16:00)
+- Kiểm tra lần cuối trạng thái test case + trả lời comment TTL nếu có.
 
 ## Ghi chú rủi ro
 
@@ -124,6 +134,10 @@ Gạch đầu dòng trải nghiệm thật để khỏi quên (tự diễn đạ
 - Cycle trả **VND 0.00** → ưu tiên pass, không cần bug nặng.
 - Không dùng chữ "test" / "tester" / "qa" trong keyword search, tên file, nội dung report.
 - Không bấm `Fail` mà không kèm issue — bị đánh giá sai cả test case.
+- ⚠️ **Rủi ro duy nhất còn lại:** step 7 (Sustainability) chấm `Pass` nhưng bug Agenda được tìm
+  thấy đúng ở block Agenda trong step 7 (báo qua Report Issue, Source Exploratory). Nếu TTL hỏi
+  → trả lời thật, ngắn gọn: bug báo riêng qua nút Report Issue, test case đã submit trước khi
+  bug được duyệt; không sửa kết quả, không mở ticket mới.
 
 ---
 **Created:** 2026-12-14

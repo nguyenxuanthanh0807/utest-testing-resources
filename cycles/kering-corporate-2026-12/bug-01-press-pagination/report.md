@@ -10,7 +10,7 @@ trùng nguyên văn, nhưng cùng trang có **7339108 "Press News – Last 3 mon
 ```
 Windows 11 - Press - Older articles unreachable
 ```
-**47 / 50 ký tự** ✅ · format `OS - Area - Issue`
+**47 / 80 ký tự** ✅ · format `OS - Area - Issue`
 
 ## Form Fields
 

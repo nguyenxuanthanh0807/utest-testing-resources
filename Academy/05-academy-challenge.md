@@ -32,6 +32,18 @@
 Mỗi nav (step 4–9): test link / button / ảnh / video / recommended resources, nộp **≥ 2 ảnh
 thuộc 2 category khác nhau**. Tổng ảnh tối thiểu **≥ 13**.
 
+## Kết quả cycle #568581 (cập nhật 16/12/2026)
+
+| Hạng mục | Trạng thái |
+|---|---|
+| Bug #7339772 — `Windows 11 - Agenda - Shows news not events` | ✅ **Approved** (16/12 02:57) — Functional · Medium · Every Time |
+| Test case #12641992 | ✅ Đã submit 15/12 — Results `Passed`, Time Spent `02:00` — Status ⏳ **Pending** |
+| Review | ✅ Đã Submit (15/12 16:33) |
+| Pass cycle | ⏳ chờ TTL duyệt test case |
+
+- Không report thêm bug (đã đủ 1 approved; bản nháp Press pagination để đó, không submit).
+- Không mở ticket mới — chỉ theo dõi comment TTL trong cycle.
+
 ## Bài học rút ra (điền sau khi xong cycle)
 
 - 
