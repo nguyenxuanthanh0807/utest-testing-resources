@@ -187,6 +187,53 @@ last name, uTest ID, and uTest email address in the body.
 | File uploaded via Drive Form | ⬜ |
 | Test case approved | ⬜ |
 | **Cycle Status** | **Preparing** |
+| **Waitlist slot** | 🟡 **Task T289112995** — *"Joining Slot Waitlist for 1 Test Case"* (2026-12-17). Chờ slot mở, có 10 phút để claim |
+| **Consent Agreement (HelloSign)** | ⬜ Chưa ký — `https://app.hellosign.com/s/Eq6oeY5R` (*MetaPassivePI - Consent*, Dropbox Sign) — ký bằng đúng email uTest |
+
+## Waitlist — Task T289112995 (2026-12-17)
+
+Thông báo mời **vào waitlist** cho 1 test case của cycle Meta Passive PI Sourcing (chưa phải slot chính thức).
+
+| Field | Giá trị |
+|-------|---------|
+| **Task ID** | `T289112995` |
+| **Region of Issuance & Billing Address** | Vietnam |
+| **PI Type** | Credit Card **hoặc** Debit Card (trừ virtual card do Citi Bank phát hành) |
+| **PI Name** | Mastercard **hoặc** Visa |
+| **Virtual card** | ✅ Được chấp nhận |
+| **Điều kiện thẻ** | Đã bật thanh toán **quốc tế + online** |
+| **Yêu cầu mới** | Sẵn sàng vào **nhóm WhatsApp** xác nhận **OTP** với khách hàng, trong khung **09:00–19:30 giờ VN** |
+| **Payout** | **$12.90** |
+| **Estimated Effort** | 1 giờ |
+| **Cơ chế waitlist** | Được thông báo đầu tiên khi slot mở → có **10 phút** để claim trước khi mở cho người khác |
+| **Consent Agreement** | Bắt buộc ký *"Consent Agreement and Data Protection Acknowledgment"* cho **mỗi slot claim** — link HelloSign: `https://app.hellosign.com/s/Eq6oeY5R` (đã kiểm tra: trang Dropbox Sign hợp lệ, tên tài liệu *MetaPassivePI - Consent*). Dùng **đúng email uTest** khi ký |
+
+**Đối chiếu với thẻ hiện có — ✅ KHỚP:**
+
+| Yêu cầu slot | Thẻ VietinBank `1338` của mình | Kết luận |
+|--------------|-------------------------------|----------|
+| Region: Vietnam | Phát hành tại VN, billing VN | ✅ |
+| Credit **hoặc** Debit | **Debit** (Visa Debit Platinum) | ✅ |
+| Mastercard **hoặc** Visa | **Visa** | ✅ |
+| Không phải virtual card Citi | Thẻ vật lý VietinBank | ✅ |
+| Quốc tế + online | Cần tự xác nhận đã bật trong app | ⚠️ Kiểm tra lại |
+| Chưa từng nộp Meta | Chưa upload file nào ở cycle này | ✅ (nhưng nếu đã nộp ở cycle Meta khác thì **không dùng lại**) |
+
+**Việc cần làm trước khi slot mở:**
+
+- [ ] Ký Consent Agreement bằng đúng email uTest (mỗi slot claim phải ký)
+- [ ] Xác nhận thẻ `1338` đã bật **thanh toán trực tuyến + quốc tế**
+- [ ] Xác nhận số điện thoại nhận **OTP** đang hoạt động (vì slot này cần đọc OTP qua WhatsApp)
+- [ ] Chuẩn bị tinh thần trực WhatsApp trong **09:00–19:30** khi có yêu cầu
+- [ ] Cân nhắc nạp tiền vào thẻ — slot có OTP giao dịch trực tiếp, số dư ~5.5 USD hiện tại **có thể không đủ** (khuyến nghị ~5 triệu VND)
+- [ ] Bật thông báo email + app uTest; slot mở là phải claim trong **10 phút**
+- [ ] Khi slot mở: đọc kỹ Slot Details + template đính kèm của cycle mới (Task T289112995 có thể thuộc cycle khác #568415) trước khi claim
+
+> ⚠️ **An toàn khi vào nhóm WhatsApp OTP:**
+> - Chỉ xác nhận OTP cho **giao dịch test do khách hàng/Meta khởi tạo đúng kịch bản** đã thông báo trước.
+> - Không gửi số thẻ đầy đủ, CVV, ngày hết hạn hay mật khẩu lên WhatsApp — chỉ đọc OTP khi được yêu cầu.
+> - Không xác nhận OTP cho giao dịch lạ, số tiền lớn bất thường hoặc ngoài khung giờ 09:00–19:30.
+> - Xác minh người mời nhóm là TE/Meta rep chính thức (email `@applausemail.com` / thông báo trên uTest).
 
 ## Chat room 568415 — trạng thái thread (2026-12-11)
 
@@ -237,6 +284,7 @@ Thành Xuân
 | 2026-12-08 10:49 | Xác nhận đúng cycle `#568415` (Round II). Claimed Slots trống, 0 slot khả dụng. Cycle end **2026-12-20 09:00** |
 | 2026-12-08 → 2026-12-20 | Theo dõi slot 2 lần/ngày; cập nhật tester profile nếu cần |
 | 2026-12-11 | Re-check slot: vẫn 0 khả dụng. Đọc room 568415 (3 thread: environment, 2× lỗi limit 250 claims). Soạn tin hỏi TE về slot — chờ gửi |
+| 2026-12-17 | Nhận thông báo **waitlist** Task `T289112995` (VN · Credit/Debit · Mastercard/Visa · OTP qua WhatsApp 09:00–19:30 · $12.90). Cần ký Consent HelloSign + sẵn sàng claim trong 10 phút |
 | TBD | Accept slot + claim test case (1-hour window) |
 | TBD | Fill, encrypt, email passcode, upload file |
 | TBD | Test case approved |
@@ -252,4 +300,4 @@ Thành Xuân
 ---
 
 **Created:** 2026-12-08
-**Last Updated:** 2026-12-11
+**Last Updated:** 2026-12-17

@@ -146,6 +146,13 @@ Script sẽ hỏi mật khẩu (ẩn, 2 lần), tạo `template-filled-encrypted
 |---------------|---------|
 | 2026-12-08 10:24 | ⛔ Available Slots: *"There are currently no available slots for you to claim"* (0 kết quả) |
 | 2026-12-11 | ⛔ Vẫn 0 slot. Room 568415 có 3 thread (environment + 2 lỗi limit 250 claims) — xem `README.md` mục *Chat room 568415* |
+| 2026-12-17 | 🟡 **Đã vào waitlist Task `T289112995`** (VN · Credit/Debit · Mastercard/Visa · OTP qua WhatsApp 09:00–19:30 · $12.90) — chờ slot mở, có **10 phút** để claim. Chi tiết: `README.md` mục *Waitlist — Task T289112995* |
+
+> ⚠️ **Slot waitlist T289112995 yêu cầu OTP qua WhatsApp** (khác slot #568415 không có yêu cầu này):
+> - [ ] Ký Consent Agreement HelloSign bằng đúng email uTest: `https://app.hellosign.com/s/Eq6oeY5R`
+> - [ ] Điện thoại cài WhatsApp, online trong khung **09:00–19:30** khi có yêu cầu
+> - [ ] Thẻ đã bật thanh toán quốc tế + online; số dư đủ cho giao dịch test (không chỉ ~5.5 USD)
+> - [ ] Không chia sẻ số thẻ/CVV qua WhatsApp — chỉ đọc OTP cho giao dịch test đã được thông báo
 
 **Cycle End: ~2026-12-20** — chỉ còn khoảng **9 ngày** (tính đến 2026-12-11). Nếu không có slot được mở, cycle kết thúc
 mà không nhận được gì → **phải theo dõi thường xuyên**.
